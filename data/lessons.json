@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "00-programa-maestro-de-cero-a-gestor-de-firma",
+    "title": "🎓 PROGRAMA MAESTRO — De cero a gestor de una firma de inversiones",
+    "file": "00 - PROGRAMA MAESTRO — de cero a gestor de firma.md",
+    "order": 0,
+    "isPrograma": true
+  },
+  {
+    "slug": "01-conceptos-base",
+    "title": "📚 Conceptos base de trading — Curso express (Lección 1)",
+    "file": "01-conceptos-base.md",
+    "order": 1,
+    "isPrograma": false
+  },
+  {
+    "slug": "02-analisis-tecnico",
+    "title": "📈 Análisis Técnico — cómo lee un gráfico el sistema (Lección 2)",
+    "file": "02-analisis-tecnico.md",
+    "order": 2,
+    "isPrograma": false
+  },
+  {
+    "slug": "03-gestion-de-riesgo",
+    "title": "🛡️ Gestión de Riesgo — cómo NO perder la cuenta (Lección 3)",
+    "file": "03-gestion-de-riesgo.md",
+    "order": 3,
+    "isPrograma": false
+  },
+  {
+    "slug": "04-tipos-de-ordenes",
+    "title": "🧾 Tipos de Órdenes — cómo se compra y se vende (Lección 4)",
+    "file": "04-tipos-de-ordenes.md",
+    "order": 4,
+    "isPrograma": false
+  },
+  {
+    "slug": "05-backtesting-y-psicologia",
+    "title": "🧪 Backtesting y Psicología — confiar en datos, no en emociones (Lección 5)",
+    "file": "05-backtesting-y-psicologia.md",
+    "order": 5,
+    "isPrograma": false
+  },
+  {
+    "slug": "06-cartera-momentum-y-validacion",
+    "title": "Lección 6 — Elegir entre varios, validar de verdad, y cuándo NO operar",
+    "file": "06-cartera-momentum-y-validacion.md",
+    "order": 6,
+    "isPrograma": false
+  },
+  {
+    "slug": "06-opciones-desde-cero",
+    "title": "Lección 6 — Opciones desde cero (qué son, costos y dónde se compran)",
+    "file": "06-opciones-desde-cero.md",
+    "order": 6,
+    "isPrograma": false
+  },
+  {
+    "slug": "07-validar-estrategias-y-por-que-lo-lento-gana",
+    "title": "Lección 7 — Validar estrategias y por qué \"lo lento y aburrido\" gana",
+    "file": "07-validar-estrategias-y-por-que-lo-lento-gana.md",
+    "order": 7,
+    "isPrograma": false
+  },
+  {
+    "slug": "08-como-invierten-los-grandes-fondos-y-que-copiamos",
+    "title": "Lección 8 — Cómo invierten los grandes fondos (y qué copiamos)",
+    "file": "08 - Como invierten los grandes fondos (y que copiamos).md",
+    "order": 8,
+    "isPrograma": false
+  },
+  {
+    "slug": "09-equipo-de-opciones-debit-vs-credit-por-volatilidad",
+    "title": "Lección 9 — Equipo de Opciones: comprar vs vender prima según la volatilidad",
+    "file": "09 - Equipo de Opciones (debit vs credit por volatilidad).md",
+    "order": 9,
+    "isPrograma": false
+  },
+  {
+    "slug": "10-equipo-de-indices-y-commodities-el-macro-manda",
+    "title": "Lección 10 — Equipo de Índices & Commodities: el macro manda",
+    "file": "10 - Equipo de Indices y Commodities (el macro manda).md",
+    "order": 10,
+    "isPrograma": false
+  },
+  {
+    "slug": "11-equipo-de-cripto-vara-alta-salud-del-proyecto",
+    "title": "Lección 11 — Equipo de Cripto: vara alta + salud del proyecto",
+    "file": "11 - Equipo de Cripto (vara alta + salud del proyecto).md",
+    "order": 11,
+    "isPrograma": false
+  },
+  {
+    "slug": "12-equipo-de-divisas-rebote-y-ahorro",
+    "title": "Lección 12 — Equipo de Divisas: rebote (EUR/CLP) y ahorro (USD/CLP)",
+    "file": "12 - Equipo de Divisas (rebote y ahorro).md",
+    "order": 12,
+    "isPrograma": false
+  },
+  {
+    "slug": "13-equipo-de-nucleo-defensivo-faber-gtaa",
+    "title": "Lección 13 — Equipo de Núcleo defensivo (Faber GTAA)",
+    "file": "13 - Equipo de Nucleo defensivo (Faber GTAA).md",
+    "order": 13,
+    "isPrograma": false
+  },
+  {
+    "slug": "14-el-metodo-de-validacion-en-accion-caso-cripto-btc",
+    "title": "Lección 14 — El método de validación en acción (caso cripto BTC 15m/4h)",
+    "file": "14 - El metodo de validacion en accion (caso cripto BTC).md",
+    "order": 14,
+    "isPrograma": false
+  },
+  {
+    "slug": "15-multiple-testing-por-que-1-de-7-siempre-pasa",
+    "title": "🎓 Lección 15 — Multiple testing: por qué \"1 de 7 siempre pasa\"",
+    "file": "15 - Multiple testing (por que 1 de 7 siempre pasa).md",
+    "order": 15,
+    "isPrograma": false
+  }
+]

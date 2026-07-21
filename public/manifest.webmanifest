@@ -1,0 +1,12 @@
+{
+  "name": "Curso de Inversiones",
+  "short_name": "Curso Inv.",
+  "description": "De cero a gestor de una firma — el curso del sistema de inversiones.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e1116",
+  "theme_color": "#0e1116",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

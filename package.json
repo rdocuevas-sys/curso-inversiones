@@ -1,0 +1,24 @@
+{
+  "name": "curso-inversiones",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "gen": "node scripts/gen-index.mjs",
+    "dev": "npm run gen && next dev",
+    "build": "npm run gen && next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-markdown": "9.0.1",
+    "remark-gfm": "4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "^5.6.3"
+  }
+}

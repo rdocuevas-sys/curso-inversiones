@@ -1,0 +1,182 @@
+{
+  "01-conceptos-base": {
+    "questions": [
+      {
+        "q": "¿Qué es el spread bid/ask?",
+        "options": [
+          "La diferencia entre el precio de compra y el de venta — un peaje que pagás en cada punta",
+          "La comisión fija que cobra el broker",
+          "Un impuesto del gobierno a cada operación",
+          "La diferencia entre el precio de hoy y el de ayer"
+        ],
+        "answer": 0,
+        "explain": "El bid (lo que pagan) siempre es más bajo que el ask (lo que piden). Comprás al ask y venderías al bid: esa diferencia la perdés aunque el precio no se mueva."
+      },
+      {
+        "q": "Somos inversionistas retail (individuos), no institucionales. ¿Qué implica para la estrategia?",
+        "options": [
+          "Competir en velocidad y datos contra los grandes fondos",
+          "NO competir en velocidad; ganar con disciplina, paciencia y reglas",
+          "Usar siempre el máximo apalancamiento posible",
+          "Operar solo en los primeros 5 minutos del día"
+        ],
+        "answer": 1,
+        "explain": "Contra los grandes en velocidad (HFT) perdemos. El edge del retail disciplinado es la paciencia y el proceso, justo lo que hace el sistema."
+      },
+      {
+        "q": "¿Qué es un ETF?",
+        "options": [
+          "La acción de una sola empresa",
+          "Un fondo que cotiza como una acción y replica un índice o tema (comprás el paquete)",
+          "Un bono del gobierno",
+          "Una criptomoneda"
+        ],
+        "answer": 1,
+        "explain": "SPY = S&P 500, XLK = tecnología, EWJ = Japón, TLT = bonos. La mitad de la watchlist son ETF: una sola compra te da toda la canasta."
+      }
+    ]
+  },
+  "02-analisis-tecnico": {
+    "questions": [
+      {
+        "q": "¿Qué mide el RSI?",
+        "options": [
+          "El valor real (fundamental) de la empresa",
+          "El momentum: si el activo está sobrecomprado o sobrevendido",
+          "La deuda de la empresa",
+          "El dividendo que paga"
+        ],
+        "answer": 1,
+        "explain": "RSI alto (>70) = sobrecompra; bajo (<30) = sobreventa. Es un indicador de momentum, no de valor."
+      },
+      {
+        "q": "¿Para qué sirve el ADX?",
+        "options": [
+          "Para medir la FUERZA de la tendencia (no su dirección)",
+          "Para predecir noticias",
+          "Para calcular impuestos",
+          "Para medir el dividendo"
+        ],
+        "answer": 0,
+        "explain": "El sistema exige ADX ≥ 25 para operar: sin fuerza de tendencia, el precio serrucha y las señales fallan (whipsaws)."
+      },
+      {
+        "q": "Comprar cuando el precio ya está muy extendido sobre su media suele dar…",
+        "options": [
+          "Mejor precio de entrada",
+          "Mal R:R — poco recorrido hacia arriba y mucho riesgo de pullback",
+          "Cero riesgo",
+          "Más dividendos"
+        ],
+        "answer": 1,
+        "explain": "Por eso el scanner marca 'ESPERAR (extendido)': mejor esperar un retroceso a mejor precio que perseguir."
+      }
+    ]
+  },
+  "03-gestion-de-riesgo": {
+    "questions": [
+      {
+        "q": "¿Cuánto arriesga el sistema por operación?",
+        "options": ["Todo el capital", "1-2% del capital", "El 50%", "Nada, nunca pierde"],
+        "answer": 1,
+        "explain": "Arriesgar 1-2% permite equivocarse muchas veces seguidas sin fundir la cuenta. Es la regla que asegura sobrevivir."
+      },
+      {
+        "q": "¿Qué es un stop-loss?",
+        "options": [
+          "El precio al que cerrás para limitar la pérdida",
+          "La ganancia objetivo",
+          "La comisión del broker",
+          "El spread"
+        ],
+        "answer": 0,
+        "explain": "Definís de antemano dónde admitís que te equivocaste. Sin stop, una pérdida chica se vuelve catastrófica."
+      },
+      {
+        "q": "Un R:R (riesgo:retorno) de 1:2 significa…",
+        "options": [
+          "Arriesgás 2 para ganar 1",
+          "Arriesgás 1 para ganar 2",
+          "Da igual cuánto ganes",
+          "Ganás siempre"
+        ],
+        "answer": 1,
+        "explain": "El sistema exige R:R ≥ 1,5: con buen R:R podés acertar menos de la mitad de las veces y aun así ganar plata."
+      }
+    ]
+  },
+  "04-tipos-de-ordenes": {
+    "questions": [
+      {
+        "q": "¿En qué se diferencia una orden de MERCADO de una LÍMITE?",
+        "options": [
+          "La de mercado se ejecuta ya al mejor precio disponible (puede pagar spread/slippage); la límite espera tu precio",
+          "La de mercado nunca se ejecuta",
+          "Son exactamente iguales",
+          "La límite no paga spread nunca"
+        ],
+        "answer": 0,
+        "explain": "Mercado = rapidez a cambio de precio incierto. Límite = precio controlado a cambio de que quizás no se llene."
+      },
+      {
+        "q": "Una orden LÍMITE de compra…",
+        "options": [
+          "Compra a cualquier precio",
+          "Compra solo a tu precio o mejor (más barato)",
+          "Vende en vez de comprar",
+          "Es lo mismo que un stop"
+        ],
+        "answer": 1,
+        "explain": "Ponés el techo que estás dispuesto a pagar. Si el mercado no llega, no comprás."
+      },
+      {
+        "q": "Lección AAPL (25-jun): una orden límite VIEJA y olvidada…",
+        "options": [
+          "No genera ningún problema",
+          "Puede ejecutarse en una caída y comprarte un 'cuchillo cayendo'",
+          "Se cancela sola con el tiempo",
+          "Siempre termina en ganancia"
+        ],
+        "answer": 1,
+        "explain": "Una orden vieja a $291 se llenó en plena caída y stopeó con −$149. Regla: revisar y cancelar órdenes pendientes antiguas."
+      }
+    ]
+  },
+  "05-backtesting-y-psicologia": {
+    "questions": [
+      {
+        "q": "¿Por qué un buen trade puede igual perder plata?",
+        "options": [
+          "Porque el proceso correcto no garantiza el resultado de UNA operación",
+          "Porque el sistema está roto",
+          "No puede: un buen trade siempre gana",
+          "Porque el broker hace trampa"
+        ],
+        "answer": 0,
+        "explain": "Se juzga el PROCESO, no el resultado puntual. Con buen proceso, en muchas operaciones el resultado se acomoda."
+      },
+      {
+        "q": "¿Qué es el overfitting (sobreajuste)?",
+        "options": [
+          "Ajustar tanto una estrategia al pasado que deja de funcionar en el futuro",
+          "Diversificar demasiado",
+          "Usar stop-loss",
+          "Operar muy poco"
+        ],
+        "answer": 0,
+        "explain": "Una estrategia que calza perfecto con el pasado suele estar memorizando ruido. Por eso se valida en datos que no vio."
+      },
+      {
+        "q": "¿Para qué sirve el walk-forward?",
+        "options": [
+          "Para inventar datos que faltan",
+          "Para validar que el edge aguanta en datos que la estrategia NO vio al optimizarse",
+          "Para subir las comisiones",
+          "Para predecir noticias"
+        ],
+        "answer": 1,
+        "explain": "Es lo que evitó perder plata real con señales falsas (caso cripto): re-optimiza y opera el tramo siguiente, como sería en vivo."
+      }
+    ]
+  }
+}
