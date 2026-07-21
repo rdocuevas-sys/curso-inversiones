@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="es"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/curso-inversiones/_next/static/css/6441150a4893aea6.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/curso-inversiones/_next/static/chunks/webpack-188a015148168d16.js"/><script src="/curso-inversiones/_next/static/chunks/fd9d1056-49ca28257eb7a92c.js" async=""></script><script src="/curso-inversiones/_next/static/chunks/117-91cf228ef0758ac3.js" async=""></script><script src="/curso-inversiones/_next/static/chunks/main-app-493c5d7e29fa9ac1.js" async=""></script><script src="/curso-inversiones/_next/static/chunks/972-12e2217c9d7e2efd.js" async=""></script><script src="/curso-inversiones/_next/static/chunks/274-8a320335a767161c.js" async=""></script><script src="/curso-inversiones/_next/static/chunks/app/programa/page-364671260a1a02b1.js" async=""></script><script src="/curso-inversiones/_next/static/chunks/app/layout-711fd03104726090.js" async=""></script><link rel="apple-touch-icon" href="/curso-inversiones/icon.svg"/><meta name="theme-color" content="#0e1116"/><title>Curso de Inversiones</title><meta name="description" content="De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."/><link rel="manifest" href="/curso-inversiones/manifest.webmanifest" crossorigin="use-credentials"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-title" content="Curso Inv."/><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/><script src="/curso-inversiones/_next/static/chunks/polyfills-42372ed130431b0a.js" noModule=""></script></head><body><header class="topbar"><a href="/curso-inversiones/">📈 Curso de Inversiones</a></header><main><article><a class="back" href="/curso-inversiones/">← Volver</a><div class="prose"><h1>🎓 PROGRAMA MAESTRO — De cero a gestor de una firma de inversiones</h1>
+<blockquote>
+<p><strong>Para quién:</strong> Raimundo, con el objetivo declarado de <strong>tomar control de una firma de inversiones</strong>:
+entender, debatir y decidir libremente sobre cada inversión, los mercados pasados y los actuales.
+<strong>Modelo:</strong> este programa condensa lo que enseñan los mejores programas del mundo —
+el <strong>CFA Program</strong> (niveles I-III, el estándar global del buy-side), los MBA de finanzas de
+<strong>Wharton / Chicago Booth / MIT Sloan</strong>, el <strong>CMT</strong> (análisis técnico profesional) y el canon
+de los practicantes (los libros que se leen en los escritorios de los fondos, no solo en aulas).
+<strong>Método:</strong> cada módulo se estudia CONTRA el sistema real — nuestras operaciones, backtests y
+reportes son los casos de estudio. Terminas cada módulo debatiendo con el Tutor (en <code>/inversiones</code>)
+hasta poder defender una posición con argumentos.</p>
+<p><strong>Duración estimada:</strong> dedicándole 8-10 h/día: <strong>Nivel 1 ≈ 3-4 semanas · Nivel 2 ≈ 6-8 semanas ·
+Nivel 3 ≈ 8-10 semanas · Nivel 4 ≈ continuo.</strong> (Un CFA completo toma ~4 años; esto es la ruta
+compacta del practicante con tutor a demanda.)</p>
+</blockquote>
+<hr/>
+<h2>Cómo usar este programa</h2>
+<ol>
+<li><strong>Orden estricto dentro de cada nivel</strong>, niveles en secuencia. No saltarse los checkpoints.</li>
+<li>Cada módulo tiene: <strong>conceptos</strong> (la terminología que hay que dominar), <strong>lectura base</strong>
+(el libro/recurso canónico), <strong>conexión al sistema</strong> (dónde ya vive esto en nuestro código/curso)
+y <strong>checkpoint</strong> (lo que debes poder hacer/debatir para aprobar).</li>
+<li>Las lecciones L1-L14 de esta carpeta son material YA escrito para ti — se citan donde calzan.</li>
+<li>Al terminar un checkpoint, díselo al Tutor en <code>/inversiones</code>: te tomará el &quot;examen oral&quot;
+(debate socrático) y lo anotamos aquí con ✅.</li>
+</ol>
+<hr/>
+<h1>NIVEL 1 — FUNDAMENTOS (el idioma de los mercados)</h1>
+<p><em>Equivalente a: Economics/Accounting core de un MBA + CFA I (parcial). Objetivo: que ninguna
+palabra de un reporte financiero o de nuestro dashboard te resulte ajena.</em></p>
+<h2>Módulo 1.1 — Qué es un mercado y quiénes juegan</h2>
+<ul>
+<li><strong>Conceptos:</strong> activo, emisor, bolsa, OTC, broker/dealer, market maker, liquidez, spread bid/ask,
+volumen, capitalización, free float, índice (S&amp;P 500, Nasdaq, IPSA), ETF, fondo mutuo vs hedge fund,
+buy-side vs sell-side, institucional vs retail, corto (short), apalancamiento, margen.</li>
+<li><strong>Lectura base:</strong> <em>&quot;A Random Walk Down Wall Street&quot;</em> (Malkiel) — panorama completo y escéptico.</li>
+<li><strong>Conexión al sistema:</strong> L1 (<code>01-conceptos-base.md</code>); la watchlist multi-mercado del dashboard.</li>
+<li><strong>Checkpoint:</strong> explicar en 5 minutos, sin notas, cómo fluye una orden desde que la apruebas
+hasta que Alpaca la llena, y qué es el spread que pagamos en cada punta.</li>
+</ul>
+<h2>Módulo 1.2 — Las clases de activo (nuestros 6 mercados y los que faltan)</h2>
+<ul>
+<li><strong>Conceptos:</strong> acciones (común/preferente, ADR), bonos (cupón, yield, duración, curva de tasas,
+high yield vs investment grade), divisas (pares, pips, carry), commodities (futuros, contango/
+backwardation, roll), cripto (spot, perpetuos, funding rate, on-chain), inmobiliario (REITs),
+private equity/venture (para conversar con LPs), cash equivalents (T-bills, BIL).</li>
+<li><strong>Lectura base:</strong> CFA I &quot;Equity &amp; Fixed Income&quot; (resumen) + <em>&quot;The Little Book of Common Sense
+Investing&quot;</em> (Bogle) para la base indexada.</li>
+<li><strong>Conexión:</strong> L10-L13 (equipos por mercado); el cesto del Núcleo (SPY/QQQ/IWM/EEM/EFA/GLD/TLT).</li>
+<li><strong>Checkpoint:</strong> para CADA activo del Núcleo, decir qué es, qué lo mueve, y por qué está (o no)
+sobre su media de 10 meses HOY (leyéndolo del reporte diario).</li>
+</ul>
+<h2>Módulo 1.3 — Contabilidad y estados financieros (leer una empresa)</h2>
+<ul>
+<li><strong>Conceptos:</strong> balance, estado de resultados, flujo de caja (operativo/inversión/financiamiento),
+ingresos vs utilidad, EBITDA, margen bruto/operativo/neto, EPS, ROE/ROA/ROIC, deuda neta,
+working capital, dilución, buybacks, dividendos, GAAP vs ajustado (&quot;earnings de mentira&quot;).</li>
+<li><strong>Lectura base:</strong> <em>&quot;Financial Statements&quot;</em> (Ittelson) — el más claro para partir; luego
+<em>&quot;Quality of Earnings&quot;</em> (O&#x27;glove) para detectar maquillaje.</li>
+<li><strong>Conexión:</strong> <code>data/fundamental.py</code> (PER, márgenes, crecimiento que ya usamos como gate).</li>
+<li><strong>Checkpoint:</strong> tomar el 10-K de GOOGL (o Visa) y explicar de dónde sale la plata, en qué se va,
+y qué mirarías tú ANTES de aprobar una posición.</li>
+</ul>
+<h2>Módulo 1.4 — Macro para inversionistas (el clima donde todo pasa)</h2>
+<ul>
+<li><strong>Conceptos:</strong> PIB, inflación (CPI/PCE), tasas de interés, la Fed y el ciclo de política monetaria,
+curva de tasas (inversión = recesión), dólar (DXY), risk-on/risk-off, VIX, empleo (NFP),
+ciclo económico (expansión→peak→recesión→recuperación), estanflación, QE/QT.</li>
+<li><strong>Lectura base:</strong> <em>&quot;How the Economic Machine Works&quot;</em> (Dalio, video+paper gratis) +
+<em>&quot;The Alchemy of Finance&quot;</em> (Soros) para reflexividad.</li>
+<li><strong>Conexión:</strong> <code>data/macro.py</code> (régimen del dólar/tasas/VIX que filtra nuestras operaciones);
+la etiqueta de régimen del reporte diario; L10.</li>
+<li><strong>Checkpoint:</strong> leer el bloque &quot;Macro&quot; del reporte de hoy y argumentar: ¿qué activos favorece
+este régimen y por qué? Comparar con lo que dice el sistema.</li>
+</ul>
+<h2>Módulo 1.5 — Riesgo y retorno (la matemática mínima)</h2>
+<ul>
+<li><strong>Conceptos:</strong> retorno simple vs compuesto (CAGR), volatilidad (desviación estándar), correlación,
+drawdown, Sharpe/Sortino, distribuciones de colas gordas, esperanza matemática (expectativa),
+R-múltiplos, riesgo de ruina, position sizing (fórmula de % fijo), Kelly (y por qué se usa fracción).</li>
+<li><strong>Lectura base:</strong> <em>&quot;Fooled by Randomness&quot;</em> (Taleb) — humildad estadística antes que fórmulas.</li>
+<li><strong>Conexión:</strong> L3 (gestión de riesgo), L5; nuestro sizing 1-2% y el heat de cartera (6%).</li>
+<li><strong>Checkpoint:</strong> calcular a mano el R-múltiplo y el efecto en el capital de nuestras 3 cerradas
+reales (GOOGL −$139,50, AAPL −$149, spread +$140) y explicar por qué el sistema sobrevive
+a rachas perdedoras.</li>
+</ul>
+<hr/>
+<h1>NIVEL 2 — ANALISTA (las tres lentes + derivados)</h1>
+<p><em>Equivalente a: CFA I-II + CMT I-II. Objetivo: generar y defender una tesis de inversión propia
+con las tres lentes (técnica, fundamental, macro/sentimiento), y dominar opciones.</em></p>
+<h2>Módulo 2.1 — Análisis técnico serio (CMT, sin astrología)</h2>
+<ul>
+<li><strong>Conceptos:</strong> tendencia y sus definiciones operativas (medias móviles, HH/HL), soporte/resistencia,
+momentum (RSI, MACD, ROC), volatilidad (ATR, Bollinger), ADX (fuerza de tendencia), volumen,
+timeframes múltiples y su alineación, breakouts vs reversión a la media (las DOS familias),
+whipsaw, patrones (con escepticismo: qué tiene evidencia y qué es folklore).</li>
+<li><strong>Lectura base:</strong> <em>&quot;Technical Analysis of the Financial Markets&quot;</em> (Murphy) — la biblia CMT;
+<em>&quot;Evidence-Based Technical Analysis&quot;</em> (Aronson) — el filtro científico.</li>
+<li><strong>Conexión:</strong> L2; <code>data/analisis_tecnico.py</code> y el scanner (score, filtros ADX≥25, no-extendido).</li>
+<li><strong>Checkpoint:</strong> tomar 3 activos del scanner de hoy (1 COMPRAR/VIGILAR, 1 ESPERAR, 1 EVITAR)
+y defender o ATACAR la clasificación del sistema, indicador por indicador.</li>
+</ul>
+<h2>Módulo 2.2 — Análisis fundamental y valorización</h2>
+<ul>
+<li><strong>Conceptos:</strong> valor intrínseco, DCF (flujos descontados, WACC, valor terminal y su fragilidad),
+múltiplos (P/E, EV/EBITDA, P/S, PEG) y cuándo usar cada uno, ventajas competitivas (moats),
+ciclo de vida de la empresa, growth vs value, calidad (ROIC sostenido), catalizadores,
+guidance y earnings (PEAD — el drift post-earnings), price targets de analistas (sus sesgos).</li>
+<li><strong>Lectura base:</strong> <em>&quot;The Intelligent Investor&quot;</em> (Graham, caps. 8 y 20 mínimo) +
+<em>&quot;Valuation&quot;</em> (McKinsey) como referencia + cartas anuales de Buffett (gratis, oro puro).</li>
+<li><strong>Conexión:</strong> la lista blanca de calidad (<code>agentes/seleccion_acciones.py</code>), sesgos del veredicto.</li>
+<li><strong>Checkpoint:</strong> armar una tesis de 1 página de una acción del S&amp;P 500 que NUESTRO sistema
+NO tenga en cartera, con valorización por múltiplos, y debatirla con el Tutor.</li>
+</ul>
+<h2>Módulo 2.3 — Sentimiento, flujos y microestructura</h2>
+<ul>
+<li><strong>Conceptos:</strong> Fear &amp; Greed, put/call ratio, posicionamiento (COT), short interest, flujos de
+fondos, sentimiento de noticias (léxicos financieros), IPOs y lock-ups (caso SPCX), market
+microstructure básica (tipos de orden, slippage, impacto, HFT — por qué no competimos ahí),
+funding rate y open interest en cripto (nuestro filtro validado).</li>
+<li><strong>Lectura base:</strong> <em>&quot;The Art of Contrary Thinking&quot;</em> (Neill) + papers de sentimiento LM.</li>
+<li><strong>Conexión:</strong> <code>data/sentimiento.py</code>, radar de noticias, vigía de IPOs; sesión 54 (filtro funding).</li>
+<li><strong>Checkpoint:</strong> explicar el whipsaw del 30-jun del Squeeze BTC y por qué el filtro de funding
+lo habría evitado — con los números del backtest (OOS 40,4%→48,4%).</li>
+</ul>
+<h2>Módulo 2.4 — OPCIONES a fondo (nuestra mesa 🎲)</h2>
+<ul>
+<li><strong>Conceptos:</strong> calls/puts, valor intrínseco vs temporal, los Greeks (delta, gamma, theta, vega)
+y qué &quot;compra&quot; cada estrategia, IV vs volatilidad realizada, IV Rank, skew, term structure,
+spreads verticales (debit/credit), iron condors, calendars, covered calls, cash-secured puts,
+el volatility risk premium (por qué vender prima cara tiene edge), gestión: 21 DTE, % del máximo,
+delta-notional (la exposición real), asignación y ejercicio, OCC symbols.</li>
+<li><strong>Lectura base:</strong> <em>&quot;Option Volatility and Pricing&quot;</em> (Natenberg) — LA referencia;
+material gratuito de tastytrade (mecánicas y gestión).</li>
+<li><strong>Conexión:</strong> L6 y L9; <code>estratega_opciones.py</code> (debit vs credit por IV Rank), <code>gestor_opciones.py</code>
+(las reglas que HOY nos hicieron cerrar GOOGL con +$140).</li>
+<li><strong>Checkpoint:</strong> explicar el trade completo del spread GOOGL 340/380: por qué esos strikes,
+qué Greeks tenía al abrir, por qué la regla de 21 DTE, y qué hubiera pasado manteniéndolo.
+Después: armar tú un spread hipotético sobre un líder actual y defender strikes y vencimiento.</li>
+</ul>
+<h2>Módulo 2.5 — Futuros, divisas y cripto (los mercados apalancados)</h2>
+<ul>
+<li><strong>Conceptos:</strong> futuros (margen, mark-to-market, roll, contango), FX (carry trade, PPP, el rol de
+las tasas — por qué &quot;no pelear contra el dólar&quot;), cripto (tokenomics, FDV/cap, dilución,
+liquidez, salud de desarrollo, perpetuos y funding, custodia, por qué la TA simple se apagó).</li>
+<li><strong>Lectura base:</strong> <em>&quot;Currency Trading and Intermarket Analysis&quot;</em> (Lien) + nuestros hallazgos
+(L11, L12, L14 — el caso cripto completo).</li>
+<li><strong>Conexión:</strong> mesa de Divisas (EUR/CLP), vara alta cripto, laboratorio <code>cripto_btc_15m/</code>.</li>
+<li><strong>Checkpoint:</strong> defender ante el Tutor por qué el sistema NO opera forex sistemático y por qué
+cripto está en &quot;academy&quot; — usando la evidencia de nuestros backtests, no opiniones.</li>
+</ul>
+<hr/>
+<h1>NIVEL 3 — GESTOR DE CARTERA (portfolio management + quant)</h1>
+<p><em>Equivalente a: CFA III + el stack cuantitativo de un fondo sistemático. Objetivo: diseñar,
+validar y gobernar carteras completas — lo que hace el sistema, pero pudiendo tú auditarlo.</em></p>
+<h2>Módulo 3.1 — Teoría de carteras (y sus límites)</h2>
+<ul>
+<li><strong>Conceptos:</strong> diversificación real (correlaciones que suben a 1 en las crisis), frontera
+eficiente, CAPM y beta, factores (value, momentum, quality, low-vol, size) y el zoológico de
+factores, risk parity, asignación estratégica vs táctica, rebalanceo, el factor risk-on/off
+(nuestro límite de heat por factor), beta vs alpha (la lección del exploratorio: +$12k que
+eran beta).</li>
+<li><strong>Lectura base:</strong> <em>&quot;Expected Returns&quot;</em> (Ilmanen) — el mapa definitivo de qué paga y por qué;
+papers de AQR (gratis) sobre momentum y value.</li>
+<li><strong>Conexión:</strong> L8 (cómo invierten los grandes); <code>cartera.py</code> (límites), <code>clasificador.py</code> (factores).</li>
+<li><strong>Checkpoint:</strong> explicar por qué 4 posiciones &quot;diversificadas&quot; (tech+semis+emergentes+cobre)
+son UNA apuesta, y cómo nuestro límite por factor lo controla. Proponer una mejora y debatirla.</li>
+</ul>
+<h2>Módulo 3.2 — Estrategias sistemáticas (el corazón del sistema)</h2>
+<ul>
+<li><strong>Conceptos:</strong> trend following (por qué funciona: sesgos conductuales + flujos), momentum
+cross-sectional vs time-series, mean reversion (cuándo sí: RSI2 en índices líquidos... y por qué
+a nosotros nos falló con costos), carry, estacionalidad (escepticismo), la rotación sectorial
+(nuestra nueva mesa), GTAA (Faber), dual momentum (GEM — por qué lo evaluamos y descartamos),
+capacity y decay de estrategias (el edge cripto que murió en 2025).</li>
+<li><strong>Lectura base:</strong> <em>&quot;Following the Trend&quot;</em> (Clenow) + <em>&quot;Dual Momentum&quot;</em> (Antonacci) +
+<em>&quot;Quantitative Momentum&quot;</em> (Gray &amp; Vogel).</li>
+<li><strong>Conexión:</strong> <code>backtest/estrategia_v2.py</code> (v2 trend validada), <code>sistematicas.py</code> (Faber, GEM,
+rotación sectorial con sus números), L13, L14.</li>
+<li><strong>Checkpoint:</strong> leer el código de <code>sistematicas.py</code> y explicar línea por línea cómo se evita
+el look-ahead (el <code>shift(1)</code>), cómo se cobran los costos, y por qué adoptamos rotación
+sectorial pero NO GEM (con los números: Sharpe 0,71 vs 0,59).</li>
+</ul>
+<h2>Módulo 3.3 — Backtesting y validación (el método científico del trading)</h2>
+<ul>
+<li><strong>Conceptos:</strong> look-ahead bias, survivorship bias, data snooping/p-hacking, overfitting,
+train/test split, walk-forward, sensibilidad de parámetros, costos y slippage realistas,
+multiple testing (probar 12 combos y elegir 1), régimen-dependencia, forward test (paper),
+los criterios de go-live (nuestros gates), cuándo RETIRAR una estrategia viva.</li>
+<li><strong>Lectura base:</strong> <em>&quot;Advances in Financial Machine Learning&quot;</em> (López de Prado, caps. de
+validación) + <em>&quot;Evidence-Based Technical Analysis&quot;</em> (Aronson, de nuevo — ahora entero).</li>
+<li><strong>Conexión:</strong> L5, L7, L14 (el caso cripto ES este módulo aplicado); walk_forward.py; los
+documentos de criterios de go-live y las auditorías.</li>
+<li><strong>Checkpoint (el más importante del programa):</strong> diseñar TÚ una estrategia simple, backtestearla
+con el framework (con ayuda del Tutor), pasarla por walk-forward, y escribir el veredicto
+honesto — aunque (especialmente si) dé negativo.</li>
+</ul>
+<h2>Módulo 3.4 — Gestión de riesgo institucional</h2>
+<ul>
+<li><strong>Conceptos:</strong> VaR y sus críticas, expected shortfall, stress testing, límites por mesa/factor/
+instrumento (nuestro pod-shop), stop-outs escalonados, riesgo de contraparte y de custodia,
+riesgo operacional (fat fingers, órdenes viejas — nuestra lección AAPL del 25-jun), riesgo de
+liquidez (cripto/opciones ilíquidas), kill switches, el rol del CRO y el PODER DE VETO.</li>
+<li><strong>Lectura base:</strong> <em>&quot;The Most Important Thing&quot;</em> (Marks) + memos de Howard Marks (gratis).</li>
+<li><strong>Conexión:</strong> <code>riesgo_central.py</code> (asignación, drawdown, academy), heat real en USD,
+delta-notional; L3, L8.</li>
+<li><strong>Checkpoint:</strong> simular ser el Gestor de Riesgo un día: leer el reporte, decidir qué mesa
+merece más/menos capital y defender el cambio con los datos del tablero.</li>
+</ul>
+<h2>Módulo 3.5 — Psicología y finanzas conductuales</h2>
+<ul>
+<li><strong>Conceptos:</strong> sesgo de confirmación, aversión a la pérdida, anclaje, recencia, FOMO, revenge
+trading, disposición (vender ganadoras/aguantar perdedoras), overconfidence tras rachas,
+por qué los sistemas existen (protegernos de nosotros), disciplina de proceso vs resultado
+(un buen trade puede perder plata), journaling.</li>
+<li><strong>Lectura base:</strong> <em>&quot;Thinking, Fast and Slow&quot;</em> (Kahneman) + <em>&quot;The Psychology of Money&quot;</em> (Housel).</li>
+<li><strong>Conexión:</strong> L5; la mesa de debate (<code>agentes/debate.py</code> — alcista vs bajista vs riesgo);
+nuestro registro de operaciones con la columna &quot;¿acertó la tesis?&quot;.</li>
+<li><strong>Checkpoint:</strong> revisar el registro completo de paper trading e identificar en CADA operación
+qué sesgo nos podría haber golpeado sin el sistema. Debate final: &quot;proceso vs resultado&quot;.</li>
+</ul>
+<hr/>
+<h1>NIVEL 4 — GESTOR DE FIRMA (dirigir el negocio)</h1>
+<p><em>Equivalente a: lo que NO enseña el CFA — la operación real de un fondo. Objetivo: dirigir la
+firma: capital, infraestructura, ejecución, medición, gobernanza y crecimiento.</em></p>
+<h2>Módulo 4.1 — Estructura y operación de una firma</h2>
+<ul>
+<li><strong>Conceptos:</strong> tipos de vehículo (cuenta propia, fondo de inversión privado, FIP chileno, AGF),
+prime broker vs retail broker (IBKR), custodia, NAV y valorización, fees (management/performance,
+high-water mark), auditoría, el stack operativo (front/middle/back office), nuestro modelo
+pod-shop (multi-mesa con riesgo central) vs single-manager.</li>
+<li><strong>Lectura base:</strong> <em>&quot;More Money Than God&quot;</em> (Mallaby) — historia y estructura de los hedge funds.</li>
+<li><strong>Conexión:</strong> L8; el registro de agentes (nuestra firma en miniatura: 16 agentes, 7 unidades).</li>
+<li><strong>Checkpoint:</strong> dibujar el organigrama de nuestra &quot;firma&quot; y de una firma real equivalente;
+identificar qué roles ya cubre el sistema y cuáles faltarían con dinero de terceros.</li>
+</ul>
+<h2>Módulo 4.2 — Ejecución, costos e infraestructura</h2>
+<ul>
+<li><strong>Conceptos:</strong> brokers y sus costos reales (comisión, spread, financiamiento de margen),
+slippage y TCA (transaction cost analysis), órdenes algorítmicas (VWAP/TWAP), colocación de
+órdenes grandes, APIs de ejecución, infraestructura 24/7 (nuestro VPS, crones, backups,
+modo degradado), redundancia de datos, y el principio: <strong>los costos matan edges delgados</strong>.</li>
+<li><strong>Conexión:</strong> todo <code>deploy/</code> y <code>brokers/</code>; la lección RSI2 (edge comido por comisiones);
+la migración futura a IBKR.</li>
+<li><strong>Checkpoint:</strong> calcular cuánto pagaríamos al año en costos con nuestra rotación de cartera
+actual en (a) Alpaca real, (b) IBKR — y decidir el broker con números.</li>
+</ul>
+<h2>Módulo 4.3 — Medición de desempeño y atribución</h2>
+<ul>
+<li><strong>Conceptos:</strong> time-weighted vs money-weighted return, benchmark correcto por mesa, atribución
+de P&amp;L (por equipo/factor/decisión — lo que hace nuestro reporte), alpha real vs beta disfrazada
+(la lección del exploratorio), track record auditable, GIPS (el estándar), reportes a inversionistas.</li>
+<li><strong>Conexión:</strong> reporte diario completo, gates por mesa, equity_historico.csv, track exploratorio
+con &quot;% sobre lo expuesto&quot;.</li>
+<li><strong>Checkpoint:</strong> escribir la &quot;carta trimestral a inversionistas&quot; de nuestro sistema con los
+datos reales del trimestre (honesta: qué funcionó, qué no, qué cambiamos y por qué).</li>
+</ul>
+<h2>Módulo 4.4 — Regulación, impuestos y ética (Chile + global)</h2>
+<ul>
+<li><strong>Conceptos:</strong> CMF y regulación de valores en Chile, administración de cartera de terceros
+(cuándo requiere licencia), impuestos a la ganancia de capital (Chile: acciones locales vs
+extranjeras, 107 LIR), estructura societaria para invertir (SpA de inversiones), lavado de
+activos y origen de fondos (UAF), insider trading, front-running, deberes fiduciarios.</li>
+<li><strong>Conexión:</strong> los agentes legal/tributario del Grupo Cuevas (<code>/legal</code>, <code>/contable-financiero</code>)
+para profundizar con especialistas.</li>
+<li><strong>Checkpoint:</strong> sesión conjunta con el agente tributario: diseñar la estructura óptima para
+operar los USD 10k reales (y luego más) desde Chile, y sus obligaciones.</li>
+</ul>
+<h2>Módulo 4.5 — Historia de los mercados (el simulador de experiencia)</h2>
+<ul>
+<li><strong>Conceptos y casos:</strong> 1929 y la Gran Depresión, Nifty Fifty (1972), lunes negro 1987
+(portfolio insurance), Japón 1990, LTCM 1998 (genios apalancados), puntocom 2000, crisis 2008
+(crédito+liquidez), flash crash 2010, COVID 2020, la inflación 2022, cripto invierno 2022
+(Luna/FTX), y las burbujas de siempre (tulipanes→IA). Por cada caso: qué señales había, quién
+sobrevivió y por qué.</li>
+<li><strong>Lectura base:</strong> <em>&quot;Manias, Panics and Crashes&quot;</em> (Kindleberger) + <em>&quot;When Genius Failed&quot;</em>
+(Lowenstein) + <em>&quot;The Big Short&quot;</em> (Lewis).</li>
+<li><strong>Conexión:</strong> nuestros backtests INCLUYEN varios de estos períodos (la rotación sectorial pasó
+2008 con −15% vs −51% del mercado — ahora sabes por qué eso importa).</li>
+<li><strong>Checkpoint final del programa:</strong> elegir una crisis, presentarla al Tutor como si fueras el
+CIO en ese momento: qué habrías visto en NUESTROS indicadores (régimen, VIX, medias, momentum),
+qué habría hecho cada mesa del sistema, y qué habrías decidido tú por encima del sistema.</li>
+</ul>
+<hr/>
+<h2>📚 Biblioteca esencial (orden de compra sugerido)</h2>
+<table><thead><tr><th>#</th><th>Libro</th><th>Nivel</th><th>Por qué</th></tr></thead><tbody><tr><td>1</td><td>The Psychology of Money — Housel</td><td>1</td><td>El marco mental correcto, fácil de leer</td></tr><tr><td>2</td><td>A Random Walk Down Wall Street — Malkiel</td><td>1</td><td>Panorama completo + escepticismo sano</td></tr><tr><td>3</td><td>Fooled by Randomness — Taleb</td><td>1</td><td>Humildad estadística</td></tr><tr><td>4</td><td>Technical Analysis of Financial Markets — Murphy</td><td>2</td><td>La referencia técnica</td></tr><tr><td>5</td><td>The Intelligent Investor — Graham</td><td>2</td><td>La base del análisis fundamental</td></tr><tr><td>6</td><td>Option Volatility and Pricing — Natenberg</td><td>2</td><td>LA biblia de opciones</td></tr><tr><td>7</td><td>Expected Returns — Ilmanen</td><td>3</td><td>Qué paga en los mercados y por qué</td></tr><tr><td>8</td><td>Following the Trend — Clenow</td><td>3</td><td>Trend following con números honestos</td></tr><tr><td>9</td><td>Evidence-Based Technical Analysis — Aronson</td><td>3</td><td>Cómo validar sin engañarse</td></tr><tr><td>10</td><td>The Most Important Thing — Marks</td><td>3</td><td>Riesgo como lo piensa un maestro</td></tr><tr><td>11</td><td>Thinking, Fast and Slow — Kahneman</td><td>3</td><td>Los sesgos, del que ganó el Nobel por describirlos</td></tr><tr><td>12</td><td>More Money Than God — Mallaby</td><td>4</td><td>Cómo funcionan las firmas de verdad</td></tr><tr><td>13</td><td>Manias, Panics and Crashes — Kindleberger</td><td>4</td><td>400 años de burbujas</td></tr><tr><td>14</td><td>When Genius Failed — Lowenstein</td><td>4</td><td>El apalancamiento mata hasta a los genios</td></tr></tbody></table>
+<p><strong>Gratis y de primer nivel:</strong> cartas de Buffett (berkshirehathaway.com) · memos de Howard Marks
+(oaktreecapital.com) · papers de AQR (aqr.com) · &quot;How the Economic Machine Works&quot; (Dalio, YouTube)
+· material de tastytrade (opciones) · Investopedia como diccionario de consulta.</p>
+<hr/>
+<h2>🗺️ Ruta de progreso (checklist vivo)</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N1.1</strong> Mercados y jugadores</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N1.2</strong> Clases de activo</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N1.3</strong> Estados financieros</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N1.4</strong> Macro</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N1.5</strong> Riesgo y retorno</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N2.1</strong> Técnico serio</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N2.2</strong> Fundamental y valorización</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N2.3</strong> Sentimiento y flujos</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N2.4</strong> Opciones a fondo</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N2.5</strong> Futuros, FX y cripto</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N3.1</strong> Teoría de carteras</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N3.2</strong> Estrategias sistemáticas</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N3.3</strong> Backtesting y validación ⭐ (el más importante)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N3.4</strong> Riesgo institucional</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N3.5</strong> Psicología</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N4.1</strong> Estructura de firma</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N4.2</strong> Ejecución y costos</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N4.3</strong> Desempeño y atribución</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N4.4</strong> Regulación e impuestos (con /legal y /contable-financiero)</li>
+<li class="task-list-item"><input type="checkbox" disabled=""/> <strong>N4.5</strong> Historia de los mercados 🎓 (checkpoint final)</li>
+</ul>
+<h2>Cómo se estudia cada día (rutina sugerida, 8-10 h)</h2>
+<ol>
+<li><strong>Mañana (mercado abierto):</strong> leer la reco diaria + reporte y ANOTAR una pregunta o desacuerdo.
+Eso es material de debate del día.</li>
+<li><strong>Bloque de estudio (3-4 h):</strong> el módulo en curso — lectura + la lección L# correspondiente.</li>
+<li><strong>Bloque práctico (2-3 h):</strong> el checkpoint del módulo contra datos reales del sistema.</li>
+<li><strong>Debate con el Tutor (<code>/inversiones</code>):</strong> defender una posición; el Tutor ataca. Sin piedad.</li>
+<li><strong>Cierre:</strong> journaling — qué aprendiste, qué decisión del sistema hoy NO entendiste (eso marca
+el próximo hueco a estudiar).</li>
+</ol>
+<blockquote>
+<p><strong>Regla de oro del programa:</strong> no se aprueba un módulo por leerlo, se aprueba por <strong>defenderlo
+en debate y aplicarlo a una decisión real del sistema.</strong> Así se forma el criterio de un gestor:
+no memorizando, sino decidiendo con las manos en la masa y un tutor que no te deja pasar una.</p>
+</blockquote></div><a class="back bottom" href="/curso-inversiones/">← Volver al índice</a></article></main><script src="/curso-inversiones/_next/static/chunks/webpack-188a015148168d16.js" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0]);self.__next_f.push([2,null])</script><script>self.__next_f.push([1,"1:HL[\"/curso-inversiones/_next/static/css/6441150a4893aea6.css\",\"style\"]\n"])</script><script>self.__next_f.push([1,"2:I[2846,[],\"\"]\n4:I[2972,[\"972\",\"static/chunks/972-12e2217c9d7e2efd.js\",\"274\",\"static/chunks/274-8a320335a767161c.js\",\"347\",\"static/chunks/app/programa/page-364671260a1a02b1.js\"],\"\"]\n5:I[3893,[\"972\",\"static/chunks/972-12e2217c9d7e2efd.js\",\"274\",\"static/chunks/274-8a320335a767161c.js\",\"347\",\"static/chunks/app/programa/page-364671260a1a02b1.js\"],\"default\"]\n7:I[4707,[],\"\"]\n8:I[6423,[],\"\"]\n9:I[6330,[\"185\",\"static/chunks/app/layout-711fd03104726090.js\"],\"default\"]\nb:I[1060,[],\"\"]\n6:T5ae4,"])</script><script>self.__next_f.push([1,"# 🎓 PROGRAMA MAESTRO — De cero a gestor de una firma de inversiones\n\n\u003e **Para quién:** Raimundo, con el objetivo declarado de **tomar control de una firma de inversiones**:\n\u003e entender, debatir y decidir libremente sobre cada inversión, los mercados pasados y los actuales.\n\u003e **Modelo:** este programa condensa lo que enseñan los mejores programas del mundo —\n\u003e el **CFA Program** (niveles I-III, el estándar global del buy-side), los MBA de finanzas de\n\u003e **Wharton / Chicago Booth / MIT Sloan**, el **CMT** (análisis técnico profesional) y el canon\n\u003e de los practicantes (los libros que se leen en los escritorios de los fondos, no solo en aulas).\n\u003e **Método:** cada módulo se estudia CONTRA el sistema real — nuestras operaciones, backtests y\n\u003e reportes son los casos de estudio. Terminas cada módulo debatiendo con el Tutor (en `/inversiones`)\n\u003e hasta poder defender una posición con argumentos.\n\u003e\n\u003e **Duración estimada:** dedicándole 8-10 h/día: **Nivel 1 ≈ 3-4 semanas · Nivel 2 ≈ 6-8 semanas ·\n\u003e Nivel 3 ≈ 8-10 semanas · Nivel 4 ≈ continuo.** (Un CFA completo toma ~4 años; esto es la ruta\n\u003e compacta del practicante con tutor a demanda.)\n\n---\n\n## Cómo usar este programa\n1. **Orden estricto dentro de cada nivel**, niveles en secuencia. No saltarse los checkpoints.\n2. Cada módulo tiene: **conceptos** (la terminología que hay que dominar), **lectura base**\n   (el libro/recurso canónico), **conexión al sistema** (dónde ya vive esto en nuestro código/curso)\n   y **checkpoint** (lo que debes poder hacer/debatir para aprobar).\n3. Las lecciones L1-L14 de esta carpeta son material YA escrito para ti — se citan donde calzan.\n4. Al terminar un checkpoint, díselo al Tutor en `/inversiones`: te tomará el \"examen oral\"\n   (debate socrático) y lo anotamos aquí con ✅.\n\n---\n\n# NIVEL 1 — FUNDAMENTOS (el idioma de los mercados)\n*Equivalente a: Economics/Accounting core de un MBA + CFA I (parcial). Objetivo: que ninguna\npalabra de un reporte financiero o de nuestro dashboard te resulte ajena.*\n\n## Módulo 1.1 — Qué es un mercado y quiénes juegan\n- **Conceptos:** activo, emisor, bolsa, OTC, broker/dealer, market maker, liquidez, spread bid/ask,\n  volumen, capitalización, free float, índice (S\u0026P 500, Nasdaq, IPSA), ETF, fondo mutuo vs hedge fund,\n  buy-side vs sell-side, institucional vs retail, corto (short), apalancamiento, margen.\n- **Lectura base:** *\"A Random Walk Down Wall Street\"* (Malkiel) — panorama completo y escéptico.\n- **Conexión al sistema:** L1 (`01-conceptos-base.md`); la watchlist multi-mercado del dashboard.\n- **Checkpoint:** explicar en 5 minutos, sin notas, cómo fluye una orden desde que la apruebas\n  hasta que Alpaca la llena, y qué es el spread que pagamos en cada punta.\n\n## Módulo 1.2 — Las clases de activo (nuestros 6 mercados y los que faltan)\n- **Conceptos:** acciones (común/preferente, ADR), bonos (cupón, yield, duración, curva de tasas,\n  high yield vs investment grade), divisas (pares, pips, carry), commodities (futuros, contango/\n  backwardation, roll), cripto (spot, perpetuos, funding rate, on-chain), inmobiliario (REITs),\n  private equity/venture (para conversar con LPs), cash equivalents (T-bills, BIL).\n- **Lectura base:** CFA I \"Equity \u0026 Fixed Income\" (resumen) + *\"The Little Book of Common Sense\n  Investing\"* (Bogle) para la base indexada.\n- **Conexión:** L10-L13 (equipos por mercado); el cesto del Núcleo (SPY/QQQ/IWM/EEM/EFA/GLD/TLT).\n- **Checkpoint:** para CADA activo del Núcleo, decir qué es, qué lo mueve, y por qué está (o no)\n  sobre su media de 10 meses HOY (leyéndolo del reporte diario).\n\n## Módulo 1.3 — Contabilidad y estados financieros (leer una empresa)\n- **Conceptos:** balance, estado de resultados, flujo de caja (operativo/inversión/financiamiento),\n  ingresos vs utilidad, EBITDA, margen bruto/operativo/neto, EPS, ROE/ROA/ROIC, deuda neta,\n  working capital, dilución, buybacks, dividendos, GAAP vs ajustado (\"earnings de mentira\").\n- **Lectura base:** *\"Financial Statements\"* (Ittelson) — el más claro para partir; luego\n  *\"Quality of Earnings\"* (O'glove) para detectar maquillaje.\n- **Conexión:** `data/fundamental.py` (PER, márgenes, crecimiento que ya usamos como gate).\n- **Checkpoint:** tomar el 10-K de GOOGL (o Visa) y explicar de dónde sale la plata, en qué se va,\n  y qué mirarías tú ANTES de aprobar una posición.\n\n## Módulo 1.4 — Macro para inversionistas (el clima donde todo pasa)\n- **Conceptos:** PIB, inflación (CPI/PCE), tasas de interés, la Fed y el ciclo de política monetaria,\n  curva de tasas (inversión = recesión), dólar (DXY), risk-on/risk-off, VIX, empleo (NFP),\n  ciclo económico (expansión→peak→recesión→recuperación), estanflación, QE/QT.\n- **Lectura base:** *\"How the Economic Machine Works\"* (Dalio, video+paper gratis) +\n  *\"The Alchemy of Finance\"* (Soros) para reflexividad.\n- **Conexión:** `data/macro.py` (régimen del dólar/tasas/VIX que filtra nuestras operaciones);\n  la etiqueta de régimen del reporte diario; L10.\n- **Checkpoint:** leer el bloque \"Macro\" del reporte de hoy y argumentar: ¿qué activos favorece\n  este régimen y por qué? Comparar con lo que dice el sistema.\n\n## Módulo 1.5 — Riesgo y retorno (la matemática mínima)\n- **Conceptos:** retorno simple vs compuesto (CAGR), volatilidad (desviación estándar), correlación,\n  drawdown, Sharpe/Sortino, distribuciones de colas gordas, esperanza matemática (expectativa),\n  R-múltiplos, riesgo de ruina, position sizing (fórmula de % fijo), Kelly (y por qué se usa fracción).\n- **Lectura base:** *\"Fooled by Randomness\"* (Taleb) — humildad estadística antes que fórmulas.\n- **Conexión:** L3 (gestión de riesgo), L5; nuestro sizing 1-2% y el heat de cartera (6%).\n- **Checkpoint:** calcular a mano el R-múltiplo y el efecto en el capital de nuestras 3 cerradas\n  reales (GOOGL −$139,50, AAPL −$149, spread +$140) y explicar por qué el sistema sobrevive\n  a rachas perdedoras.\n\n---\n\n# NIVEL 2 — ANALISTA (las tres lentes + derivados)\n*Equivalente a: CFA I-II + CMT I-II. Objetivo: generar y defender una tesis de inversión propia\ncon las tres lentes (técnica, fundamental, macro/sentimiento), y dominar opciones.*\n\n## Módulo 2.1 — Análisis técnico serio (CMT, sin astrología)\n- **Conceptos:** tendencia y sus definiciones operativas (medias móviles, HH/HL), soporte/resistencia,\n  momentum (RSI, MACD, ROC), volatilidad (ATR, Bollinger), ADX (fuerza de tendencia), volumen,\n  timeframes múltiples y su alineación, breakouts vs reversión a la media (las DOS familias),\n  whipsaw, patrones (con escepticismo: qué tiene evidencia y qué es folklore).\n- **Lectura base:** *\"Technical Analysis of the Financial Markets\"* (Murphy) — la biblia CMT;\n  *\"Evidence-Based Technical Analysis\"* (Aronson) — el filtro científico.\n- **Conexión:** L2; `data/analisis_tecnico.py` y el scanner (score, filtros ADX≥25, no-extendido).\n- **Checkpoint:** tomar 3 activos del scanner de hoy (1 COMPRAR/VIGILAR, 1 ESPERAR, 1 EVITAR)\n  y defender o ATACAR la clasificación del sistema, indicador por indicador.\n\n## Módulo 2.2 — Análisis fundamental y valorización\n- **Conceptos:** valor intrínseco, DCF (flujos descontados, WACC, valor terminal y su fragilidad),\n  múltiplos (P/E, EV/EBITDA, P/S, PEG) y cuándo usar cada uno, ventajas competitivas (moats),\n  ciclo de vida de la empresa, growth vs value, calidad (ROIC sostenido), catalizadores,\n  guidance y earnings (PEAD — el drift post-earnings), price targets de analistas (sus sesgos).\n- **Lectura base:** *\"The Intelligent Investor\"* (Graham, caps. 8 y 20 mínimo) +\n  *\"Valuation\"* (McKinsey) como referencia + cartas anuales de Buffett (gratis, oro puro).\n- **Conexión:** la lista blanca de calidad (`agentes/seleccion_acciones.py`), sesgos del veredicto.\n- **Checkpoint:** armar una tesis de 1 página de una acción del S\u0026P 500 que NUESTRO sistema\n  NO tenga en cartera, con valorización por múltiplos, y debatirla con el Tutor.\n\n## Módulo 2.3 — Sentimiento, flujos y microestructura\n- **Conceptos:** Fear \u0026 Greed, put/call ratio, posicionamiento (COT), short interest, flujos de\n  fondos, sentimiento de noticias (léxicos financieros), IPOs y lock-ups (caso SPCX), market\n  microstructure básica (tipos de orden, slippage, impacto, HFT — por qué no competimos ahí),\n  funding rate y open interest en cripto (nuestro filtro validado).\n- **Lectura base:** *\"The Art of Contrary Thinking\"* (Neill) + papers de sentimiento LM.\n- **Conexión:** `data/sentimiento.py`, radar de noticias, vigía de IPOs; sesión 54 (filtro funding).\n- **Checkpoint:** explicar el whipsaw del 30-jun del Squeeze BTC y por qué el filtro de funding\n  lo habría evitado — con los números del backtest (OOS 40,4%→48,4%).\n\n## Módulo 2.4 — OPCIONES a fondo (nuestra mesa 🎲)\n- **Conceptos:** calls/puts, valor intrínseco vs temporal, los Greeks (delta, gamma, theta, vega)\n  y qué \"compra\" cada estrategia, IV vs volatilidad realizada, IV Rank, skew, term structure,\n  spreads verticales (debit/credit), iron condors, calendars, covered calls, cash-secured puts,\n  el volatility risk premium (por qué vender prima cara tiene edge), gestión: 21 DTE, % del máximo,\n  delta-notional (la exposición real), asignación y ejercicio, OCC symbols.\n- **Lectura base:** *\"Option Volatility and Pricing\"* (Natenberg) — LA referencia;\n  material gratuito de tastytrade (mecánicas y gestión).\n- **Conexión:** L6 y L9; `estratega_opciones.py` (debit vs credit por IV Rank), `gestor_opciones.py`\n  (las reglas que HOY nos hicieron cerrar GOOGL con +$140).\n- **Checkpoint:** explicar el trade completo del spread GOOGL 340/380: por qué esos strikes,\n  qué Greeks tenía al abrir, por qué la regla de 21 DTE, y qué hubiera pasado manteniéndolo.\n  Después: armar tú un spread hipotético sobre un líder actual y defender strikes y vencimiento.\n\n## Módulo 2.5 — Futuros, divisas y cripto (los mercados apalancados)\n- **Conceptos:** futuros (margen, mark-to-market, roll, contango), FX (carry trade, PPP, el rol de\n  las tasas — por qué \"no pelear contra el dólar\"), cripto (tokenomics, FDV/cap, dilución,\n  liquidez, salud de desarrollo, perpetuos y funding, custodia, por qué la TA simple se apagó).\n- **Lectura base:** *\"Currency Trading and Intermarket Analysis\"* (Lien) + nuestros hallazgos\n  (L11, L12, L14 — el caso cripto completo).\n- **Conexión:** mesa de Divisas (EUR/CLP), vara alta cripto, laboratorio `cripto_btc_15m/`.\n- **Checkpoint:** defender ante el Tutor por qué el sistema NO opera forex sistemático y por qué\n  cripto está en \"academy\" — usando la evidencia de nuestros backtests, no opiniones.\n\n---\n\n# NIVEL 3 — GESTOR DE CARTERA (portfolio management + quant)\n*Equivalente a: CFA III + el stack cuantitativo de un fondo sistemático. Objetivo: diseñar,\nvalidar y gobernar carteras completas — lo que hace el sistema, pero pudiendo tú auditarlo.*\n\n## Módulo 3.1 — Teoría de carteras (y sus límites)\n- **Conceptos:** diversificación real (correlaciones que suben a 1 en las crisis), frontera\n  eficiente, CAPM y beta, factores (value, momentum, quality, low-vol, size) y el zoológico de\n  factores, risk parity, asignación estratégica vs táctica, rebalanceo, el factor risk-on/off\n  (nuestro límite de heat por factor), beta vs alpha (la lección del exploratorio: +$12k que\n  eran beta).\n- **Lectura base:** *\"Expected Returns\"* (Ilmanen) — el mapa definitivo de qué paga y por qué;\n  papers de AQR (gratis) sobre momentum y value.\n- **Conexión:** L8 (cómo invierten los grandes); `cartera.py` (límites), `clasificador.py` (factores).\n- **Checkpoint:** explicar por qué 4 posiciones \"diversificadas\" (tech+semis+emergentes+cobre)\n  son UNA apuesta, y cómo nuestro límite por factor lo controla. Proponer una mejora y debatirla.\n\n## Módulo 3.2 — Estrategias sistemáticas (el corazón del sistema)\n- **Conceptos:** trend following (por qué funciona: sesgos conductuales + flujos), momentum\n  cross-sectional vs time-series, mean reversion (cuándo sí: RSI2 en índices líquidos... y por qué\n  a nosotros nos falló con costos), carry, estacionalidad (escepticismo), la rotación sectorial\n  (nuestra nueva mesa), GTAA (Faber), dual momentum (GEM — por qué lo evaluamos y descartamos),\n  capacity y decay de estrategias (el edge cripto que murió en 2025).\n- **Lectura base:** *\"Following the Trend\"* (Clenow) + *\"Dual Momentum\"* (Antonacci) +\n  *\"Quantitative Momentum\"* (Gray \u0026 Vogel).\n- **Conexión:** `backtest/estrategia_v2.py` (v2 trend validada), `sistematicas.py` (Faber, GEM,\n  rotación sectorial con sus números), L13, L14.\n- **Checkpoint:** leer el código de `sistematicas.py` y explicar línea por línea cómo se evita\n  el look-ahead (el `shift(1)`), cómo se cobran los costos, y por qué adoptamos rotación\n  sectorial pero NO GEM (con los números: Sharpe 0,71 vs 0,59).\n\n## Módulo 3.3 — Backtesting y validación (el método científico del trading)\n- **Conceptos:** look-ahead bias, survivorship bias, data snooping/p-hacking, overfitting,\n  train/test split, walk-forward, sensibilidad de parámetros, costos y slippage realistas,\n  multiple testing (probar 12 combos y elegir 1), régimen-dependencia, forward test (paper),\n  los criterios de go-live (nuestros gates), cuándo RETIRAR una estrategia viva.\n- **Lectura base:** *\"Advances in Financial Machine Learning\"* (López de Prado, caps. de\n  validación) + *\"Evidence-Based Technical Analysis\"* (Aronson, de nuevo — ahora entero).\n- **Conexión:** L5, L7, L14 (el caso cripto ES este módulo aplicado); walk_forward.py; los\n  documentos de criterios de go-live y las auditorías.\n- **Checkpoint (el más importante del programa):** diseñar TÚ una estrategia simple, backtestearla\n  con el framework (con ayuda del Tutor), pasarla por walk-forward, y escribir el veredicto\n  honesto — aunque (especialmente si) dé negativo.\n\n## Módulo 3.4 — Gestión de riesgo institucional\n- **Conceptos:** VaR y sus críticas, expected shortfall, stress testing, límites por mesa/factor/\n  instrumento (nuestro pod-shop), stop-outs escalonados, riesgo de contraparte y de custodia,\n  riesgo operacional (fat fingers, órdenes viejas — nuestra lección AAPL del 25-jun), riesgo de\n  liquidez (cripto/opciones ilíquidas), kill switches, el rol del CRO y el PODER DE VETO.\n- **Lectura base:** *\"The Most Important Thing\"* (Marks) + memos de Howard Marks (gratis).\n- **Conexión:** `riesgo_central.py` (asignación, drawdown, academy), heat real en USD,\n  delta-notional; L3, L8.\n- **Checkpoint:** simular ser el Gestor de Riesgo un día: leer el reporte, decidir qué mesa\n  merece más/menos capital y defender el cambio con los datos del tablero.\n\n## Módulo 3.5 — Psicología y finanzas conductuales\n- **Conceptos:** sesgo de confirmación, aversión a la pérdida, anclaje, recencia, FOMO, revenge\n  trading, disposición (vender ganadoras/aguantar perdedoras), overconfidence tras rachas,\n  por qué los sistemas existen (protegernos de nosotros), disciplina de proceso vs resultado\n  (un buen trade puede perder plata), journaling.\n- **Lectura base:** *\"Thinking, Fast and Slow\"* (Kahneman) + *\"The Psychology of Money\"* (Housel).\n- **Conexión:** L5; la mesa de debate (`agentes/debate.py` — alcista vs bajista vs riesgo);\n  nuestro registro de operaciones con la columna \"¿acertó la tesis?\".\n- **Checkpoint:** revisar el registro completo de paper trading e identificar en CADA operación\n  qué sesgo nos podría haber golpeado sin el sistema. Debate final: \"proceso vs resultado\".\n\n---\n\n# NIVEL 4 — GESTOR DE FIRMA (dirigir el negocio)\n*Equivalente a: lo que NO enseña el CFA — la operación real de un fondo. Objetivo: dirigir la\nfirma: capital, infraestructura, ejecución, medición, gobernanza y crecimiento.*\n\n## Módulo 4.1 — Estructura y operación de una firma\n- **Conceptos:** tipos de vehículo (cuenta propia, fondo de inversión privado, FIP chileno, AGF),\n  prime broker vs retail broker (IBKR), custodia, NAV y valorización, fees (management/performance,\n  high-water mark), auditoría, el stack operativo (front/middle/back office), nuestro modelo\n  pod-shop (multi-mesa con riesgo central) vs single-manager.\n- **Lectura base:** *\"More Money Than God\"* (Mallaby) — historia y estructura de los hedge funds.\n- **Conexión:** L8; el registro de agentes (nuestra firma en miniatura: 16 agentes, 7 unidades).\n- **Checkpoint:** dibujar el organigrama de nuestra \"firma\" y de una firma real equivalente;\n  identificar qué roles ya cubre el sistema y cuáles faltarían con dinero de terceros.\n\n## Módulo 4.2 — Ejecución, costos e infraestructura\n- **Conceptos:** brokers y sus costos reales (comisión, spread, financiamiento de margen),\n  slippage y TCA (transaction cost analysis), órdenes algorítmicas (VWAP/TWAP), colocación de\n  órdenes grandes, APIs de ejecución, infraestructura 24/7 (nuestro VPS, crones, backups,\n  modo degradado), redundancia de datos, y el principio: **los costos matan edges delgados**.\n- **Conexión:** todo `deploy/` y `brokers/`; la lección RSI2 (edge comido por comisiones);\n  la migración futura a IBKR.\n- **Checkpoint:** calcular cuánto pagaríamos al año en costos con nuestra rotación de cartera\n  actual en (a) Alpaca real, (b) IBKR — y decidir el broker con números.\n\n## Módulo 4.3 — Medición de desempeño y atribución\n- **Conceptos:** time-weighted vs money-weighted return, benchmark correcto por mesa, atribución\n  de P\u0026L (por equipo/factor/decisión — lo que hace nuestro reporte), alpha real vs beta disfrazada\n  (la lección del exploratorio), track record auditable, GIPS (el estándar), reportes a inversionistas.\n- **Conexión:** reporte diario completo, gates por mesa, equity_historico.csv, track exploratorio\n  con \"% sobre lo expuesto\".\n- **Checkpoint:** escribir la \"carta trimestral a inversionistas\" de nuestro sistema con los\n  datos reales del trimestre (honesta: qué funcionó, qué no, qué cambiamos y por qué).\n\n## Módulo 4.4 — Regulación, impuestos y ética (Chile + global)\n- **Conceptos:** CMF y regulación de valores en Chile, administración de cartera de terceros\n  (cuándo requiere licencia), impuestos a la ganancia de capital (Chile: acciones locales vs\n  extranjeras, 107 LIR), estructura societaria para invertir (SpA de inversiones), lavado de\n  activos y origen de fondos (UAF), insider trading, front-running, deberes fiduciarios.\n- **Conexión:** los agentes legal/tributario del Grupo Cuevas (`/legal`, `/contable-financiero`)\n  para profundizar con especialistas.\n- **Checkpoint:** sesión conjunta con el agente tributario: diseñar la estructura óptima para\n  operar los USD 10k reales (y luego más) desde Chile, y sus obligaciones.\n\n## Módulo 4.5 — Historia de los mercados (el simulador de experiencia)\n- **Conceptos y casos:** 1929 y la Gran Depresión, Nifty Fifty (1972), lunes negro 1987\n  (portfolio insurance), Japón 1990, LTCM 1998 (genios apalancados), puntocom 2000, crisis 2008\n  (crédito+liquidez), flash crash 2010, COVID 2020, la inflación 2022, cripto invierno 2022\n  (Luna/FTX), y las burbujas de siempre (tulipanes→IA). Por cada caso: qué señales había, quién\n  sobrevivió y por qué.\n- **Lectura base:** *\"Manias, Panics and Crashes\"* (Kindleberger) + *\"When Genius Failed\"*\n  (Lowenstein) + *\"The Big Short\"* (Lewis).\n- **Conexión:** nuestros backtests INCLUYEN varios de estos períodos (la rotación sectorial pasó\n  2008 con −15% vs −51% del mercado — ahora sabes por qué eso importa).\n- **Checkpoint final del programa:** elegir una crisis, presentarla al Tutor como si fueras el\n  CIO en ese momento: qué habrías visto en NUESTROS indicadores (régimen, VIX, medias, momentum),\n  qué habría hecho cada mesa del sistema, y qué habrías decidido tú por encima del sistema.\n\n---\n\n## 📚 Biblioteca esencial (orden de compra sugerido)\n| # | Libro | Nivel | Por qué |\n|---|---|---|---|\n| 1 | The Psychology of Money — Housel | 1 | El marco mental correcto, fácil de leer |\n| 2 | A Random Walk Down Wall Street — Malkiel | 1 | Panorama completo + escepticismo sano |\n| 3 | Fooled by Randomness — Taleb | 1 | Humildad estadística |\n| 4 | Technical Analysis of Financial Markets — Murphy | 2 | La referencia técnica |\n| 5 | The Intelligent Investor — Graham | 2 | La base del análisis fundamental |\n| 6 | Option Volatility and Pricing — Natenberg | 2 | LA biblia de opciones |\n| 7 | Expected Returns — Ilmanen | 3 | Qué paga en los mercados y por qué |\n| 8 | Following the Trend — Clenow | 3 | Trend following con números honestos |\n| 9 | Evidence-Based Technical Analysis — Aronson | 3 | Cómo validar sin engañarse |\n| 10 | The Most Important Thing — Marks | 3 | Riesgo como lo piensa un maestro |\n| 11 | Thinking, Fast and Slow — Kahneman | 3 | Los sesgos, del que ganó el Nobel por describirlos |\n| 12 | More Money Than God — Mallaby | 4 | Cómo funcionan las firmas de verdad |\n| 13 | Manias, Panics and Crashes — Kindleberger | 4 | 400 años de burbujas |\n| 14 | When Genius Failed — Lowenstein | 4 | El apalancamiento mata hasta a los genios |\n\n**Gratis y de primer nivel:** cartas de Buffett (berkshirehathaway.com) · memos de Howard Marks\n(oaktreecapital.com) · papers de AQR (aqr.com) · \"How the Economic Machine Works\" (Dalio, YouTube)\n· material de tastytrade (opciones) · Investopedia como diccionario de consulta.\n\n---\n\n## 🗺️ Ruta de progreso (checklist vivo)\n- [ ] **N1.1** Mercados y jugadores\n- [ ] **N1.2** Clases de activo\n- [ ] **N1.3** Estados financieros\n- [ ] **N1.4** Macro\n- [ ] **N1.5** Riesgo y retorno\n- [ ] **N2.1** Técnico serio\n- [ ] **N2.2** Fundamental y valorización\n- [ ] **N2.3** Sentimiento y flujos\n- [ ] **N2.4** Opciones a fondo\n- [ ] **N2.5** Futuros, FX y cripto\n- [ ] **N3.1** Teoría de carteras\n- [ ] **N3.2** Estrategias sistemáticas\n- [ ] **N3.3** Backtesting y validación ⭐ (el más importante)\n- [ ] **N3.4** Riesgo institucional\n- [ ] **N3.5** Psicología\n- [ ] **N4.1** Estructura de firma\n- [ ] **N4.2** Ejecución y costos\n- [ ] **N4.3** Desempeño y atribución\n- [ ] **N4.4** Regulación e impuestos (con /legal y /contable-financiero)\n- [ ] **N4.5** Historia de los mercados 🎓 (checkpoint final)\n\n## Cómo se estudia cada día (rutina sugerida, 8-10 h)\n1. **Mañana (mercado abierto):** leer la reco diaria + reporte y ANOTAR una pregunta o desacuerdo.\n   Eso es material de debate del día.\n2. **Bloque de estudio (3-4 h):** el módulo en curso — lectura + la lección L# correspondiente.\n3. **Bloque práctico (2-3 h):** el checkpoint del módulo contra datos reales del sistema.\n4. **Debate con el Tutor (`/inversiones`):** defender una posición; el Tutor ataca. Sin piedad.\n5. **Cierre:** journaling — qué aprendiste, qué decisión del sistema hoy NO entendiste (eso marca\n   el próximo hueco a estudiar).\n\n\u003e **Regla de oro del programa:** no se aprueba un módulo por leerlo, se aprueba por **defenderlo\n\u003e en debate y aplicarlo a una decisión real del sistema.** Así se forma el criterio de un gestor:\n\u003e no memorizando, sino decidiendo con las manos en la masa y un tutor que no te deja pasar una.\n"])</script><script>self.__next_f.push([1,"c:[]\n"])</script><script>self.__next_f.push([1,"0:[\"$\",\"$L2\",null,{\"buildId\":\"c7Sbl6SY4obN80tAs4ZJY\",\"assetPrefix\":\"/curso-inversiones\",\"urlParts\":[\"\",\"programa\",\"\"],\"initialTree\":[\"\",{\"children\":[\"programa\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],\"initialSeedData\":[\"\",{\"children\":[\"programa\",{\"children\":[\"__PAGE__\",{},[[\"$L3\",[\"$\",\"article\",null,{\"children\":[[\"$\",\"$L4\",null,{\"href\":\"/\",\"className\":\"back\",\"children\":\"← Volver\"}],[\"$\",\"$L5\",null,{\"children\":\"$6\"}],[\"$\",\"$L4\",null,{\"href\":\"/\",\"className\":\"back bottom\",\"children\":\"← Volver al índice\"}]]}],null],null],null]},[null,[\"$\",\"$L7\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"programa\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L8\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null]},[[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/curso-inversiones/_next/static/css/6441150a4893aea6.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"es\",\"children\":[[\"$\",\"head\",null,{\"children\":[\"$\",\"link\",null,{\"rel\":\"apple-touch-icon\",\"href\":\"/curso-inversiones/icon.svg\"}]}],[\"$\",\"body\",null,{\"children\":[[\"$\",\"header\",null,{\"className\":\"topbar\",\"children\":[\"$\",\"a\",null,{\"href\":\"/curso-inversiones/\",\"children\":\"📈 Curso de Inversiones\"}]}],[\"$\",\"main\",null,{\"children\":[\"$\",\"$L7\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L8\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":\"404\"}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],\"notFoundStyles\":[]}]}],[\"$\",\"$L9\",null,{}]]}]]}]],null],null],\"couldBeIntercepted\":false,\"initialHead\":[null,\"$La\"],\"globalErrorComponent\":\"$b\",\"missingSlots\":\"$Wc\"}]\n"])</script><script>self.__next_f.push([1,"a:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"1\",{\"name\":\"theme-color\",\"content\":\"#0e1116\"}],[\"$\",\"meta\",\"2\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"3\",{\"children\":\"Curso de Inversiones\"}],[\"$\",\"meta\",\"4\",{\"name\":\"description\",\"content\":\"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo.\"}],[\"$\",\"link\",\"5\",{\"rel\":\"manifest\",\"href\":\"/curso-inversiones/manifest.webmanifest\",\"crossOrigin\":\"use-credentials\"}],[\"$\",\"meta\",\"6\",{\"name\":\"apple-mobile-web-app-capable\",\"content\":\"yes\"}],[\"$\",\"meta\",\"7\",{\"name\":\"apple-mobile-web-app-title\",\"content\":\"Curso Inv.\"}],[\"$\",\"meta\",\"8\",{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"black-translucent\"}]]\n3:null\n"])</script></body></html>

@@ -1,0 +1,94 @@
+2:I[7401,["972","static/chunks/972-12e2217c9d7e2efd.js","274","static/chunks/274-8a320335a767161c.js","131","static/chunks/app/l/%5Bslug%5D/page-b8847c331a8409c5.js"],"default"]
+4:I[4707,[],""]
+6:I[6423,[],""]
+7:I[6330,["185","static/chunks/app/layout-711fd03104726090.js"],"default"]
+3:T1368,# 📚 Conceptos base de trading — Curso express (Lección 1)
+
+> Documento vivo. Lo va alimentando el agente **Tutor**. Léelo sin prisa; cada vez que el sistema te recomiende algo, va a usar estas palabras y aquí tendrás el significado.
+
+---
+
+## 1. Los tipos de mercado (en qué se puede invertir)
+
+| Mercado | Qué es | Riesgo | Por dónde empezamos |
+|---|---|---|---|
+| **Cripto (spot)** | Comprar la moneda real (BTC, ETH). 24/7. | Alto (volátil) | ✅ Fase 1 — ya tienes Binance |
+| **Acciones / ETF** | Trozo de una empresa / canasta de empresas | Medio | Fase 2 (Alpaca demo) |
+| **Forex** | Cambio entre monedas (EUR/USD) | Alto (apalancado) | Fase 2-3 |
+| **Opciones** | Contrato: derecho a comprar/vender a un precio | Muy alto | Fase 3 (necesita broker especial) |
+| **Futuros / índices** | Apuesta apalancada a un precio futuro | Muy alto | Más adelante |
+
+---
+
+## 2. Cómo se mira un precio
+
+- **Vela (candle / OHLC):** resume un período (ej. 1 día). Tiene 4 datos: **O**pen (apertura), **H**igh (máximo), **L**ow (mínimo), **C**lose (cierre). Verde = subió, roja = bajó.
+- **Volumen:** cuánto se transó. Mucho volumen = el movimiento es "de verdad" y hay con quién comprar/vender.
+- **Liquidez:** qué tan fácil es entrar y salir sin mover el precio. BTC = muy líquido; una moneda chica = ilíquida (peligroso).
+- **Timeframe (marco temporal):** la "lupa". 1 minuto = day trading; 1 día/semana = swing y posiciones largas.
+
+---
+
+## 3. Las tres formas de analizar (lo que harán tus agentes)
+
+1. **Análisis Técnico** → mira el gráfico y patrones. *"El precio rebotó donde siempre rebota."* Indicadores: medias móviles, RSI (sobrecompra/sobreventa), MACD.
+2. **Análisis Fundamental** → mira el valor real. En acciones: ganancias, deuda. En cripto: uso de la red, equipo, tokenomics.
+3. **Análisis de Sentimiento** → mira el ánimo: noticias, X/Twitter, Reddit, índice de Miedo y Codicia. *"Todos están eufóricos = ojo, suele ser techo."*
+
+Una buena recomendación combina las tres. Por eso tenemos un agente por cada una + un Orquestador que las junta.
+
+---
+
+## 4. Gestión de riesgo (LO MÁS IMPORTANTE — esto cuida tus $10.000)
+
+- **Tamaño de posición (position sizing):** cuánto pones en UNA operación. Regla de oro para empezar: **arriesgar máximo 1-2% del capital por operación** (en $10k = $100-$200). Así, aunque te equivoques 10 veces seguidas, sigues vivo.
+- **Stop-loss:** orden automática que cierra la posición si el precio cae hasta X. Es tu **paracaídas**. Sin stop-loss no se opera.
+- **Take-profit:** lo contrario, cierra cuando ganaste lo planeado.
+- **Relación Riesgo/Beneficio (R:R):** si arriesgas $100 para ganar $300, es 1:3. Buscamos ≥ 1:2.
+- **Drawdown:** cuánto has bajado desde tu punto más alto. Si llegaste a $12k y bajaste a $9k, drawdown = -25%. Mide el dolor.
+- **Apalancamiento (leverage):** operar con dinero prestado (x2, x10...). Multiplica ganancias **y pérdidas**. Con x10, una caída de 10% te liquida (pierdes todo lo de esa operación). 🚫 Al inicio: SIN apalancamiento.
+
+---
+
+## 5. Tipos de orden (cómo se compra/vende)
+
+- **Market (a mercado):** compra YA al precio actual. Rápido, pero pagas un poco más.
+- **Limit (límite):** "compra solo si baja a $X". Más barato, pero puede no ejecutarse.
+- **Stop:** se activa al tocar un precio (se usa para el stop-loss).
+
+---
+
+## 6. Los costos (lo que te come la ganancia)
+
+- **Comisión:** lo que cobra el exchange por operar (Binance ~0,1%).
+- **Spread:** diferencia entre precio de compra y de venta.
+- **Slippage:** te ejecutan a un precio peor que el visto (en mercados rápidos/ilíquidos).
+- **Funding (en futuros):** pago periódico por mantener posición apalancada.
+- 👉 Operar mucho (overtrading) = pagar muchas comisiones = perder por goteo. Menos es más.
+
+---
+
+## 7. Greeks de opciones (vistazo, lo veremos en Fase 3)
+
+Las opciones se miden con letras griegas: **Delta** (cuánto se mueve la opción si el activo se mueve $1), **Theta** (cuánto pierde por el paso del tiempo), **Vega** (sensibilidad a la volatilidad), **Gamma** (qué tan rápido cambia el Delta). No te preocupes ahora; cuando lleguemos, el Estratega de Opciones te lo explica con ejemplos.
+
+---
+
+## 8. Paper trading (donde empezamos)
+
+Operar con **dinero simulado** pero datos reales. Sirve para aprender y para probar si las recomendaciones del sistema funcionan, **sin arriesgar un peso**. Vamos a estar acá un par de semanas antes de tocar tus $10k.
+
+---
+
+### ✍️ Tu mini-glosario rápido
+- **Long:** apostar a que sube. **Short:** apostar a que baja.
+- **HODL:** mantener a largo plazo (cripto).
+- **Bull (toro):** mercado al alza. **Bear (oso):** mercado a la baja.
+- **ATH:** All Time High, máximo histórico.
+- **DCA:** Dollar Cost Averaging, comprar de a poco en el tiempo para promediar precio.
+
+> Próxima lección (02): cómo lee un gráfico el Analista Técnico, con el ejemplo real de BTC que ya bajamos.
+5:["slug","01-conceptos-base","d"]
+0:["c7Sbl6SY4obN80tAs4ZJY",[[["",{"children":["l",{"children":[["slug","01-conceptos-base","d"],{"children":["__PAGE__?{\"slug\":\"01-conceptos-base\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["l",{"children":[["slug","01-conceptos-base","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"01-conceptos-base","md":"$3","quiz":{"questions":[{"q":"¿Qué es el spread bid/ask?","options":["La diferencia entre el precio de compra y el de venta — un peaje que pagás en cada punta","La comisión fija que cobra el broker","Un impuesto del gobierno a cada operación","La diferencia entre el precio de hoy y el de ayer"],"answer":0,"explain":"El bid (lo que pagan) siempre es más bajo que el ask (lo que piden). Comprás al ask y venderías al bid: esa diferencia la perdés aunque el precio no se mueva."},{"q":"Somos inversionistas retail (individuos), no institucionales. ¿Qué implica para la estrategia?","options":["Competir en velocidad y datos contra los grandes fondos","NO competir en velocidad; ganar con disciplina, paciencia y reglas","Usar siempre el máximo apalancamiento posible","Operar solo en los primeros 5 minutos del día"],"answer":1,"explain":"Contra los grandes en velocidad (HFT) perdemos. El edge del retail disciplinado es la paciencia y el proceso, justo lo que hace el sistema."},{"q":"¿Qué es un ETF?","options":["La acción de una sola empresa","Un fondo que cotiza como una acción y replica un índice o tema (comprás el paquete)","Un bono del gobierno","Una criptomoneda"],"answer":1,"explain":"SPY = S&P 500, XLK = tecnología, EWJ = Japón, TLT = bonos. La mitad de la watchlist son ETF: una sola compra te da toda la canasta."}]}}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/curso-inversiones/_next/static/css/6441150a4893aea6.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","link",null,{"rel":"apple-touch-icon","href":"/curso-inversiones/icon.svg"}]}],["$","body",null,{"children":[["$","header",null,{"className":"topbar","children":["$","a",null,{"href":"/curso-inversiones/","children":"📈 Curso de Inversiones"}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}],["$","$L7",null,{}]]}]]}]],null],null],["$L8",null]]]]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#0e1116"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"Curso de Inversiones"}],["$","meta","4",{"name":"description","content":"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."}],["$","link","5",{"rel":"manifest","href":"/curso-inversiones/manifest.webmanifest","crossOrigin":"use-credentials"}],["$","meta","6",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Curso Inv."}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
+1:null

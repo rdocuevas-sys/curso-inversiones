@@ -1,0 +1,51 @@
+2:I[7401,["972","static/chunks/972-12e2217c9d7e2efd.js","274","static/chunks/274-8a320335a767161c.js","131","static/chunks/app/l/%5Bslug%5D/page-b8847c331a8409c5.js"],"default"]
+4:I[4707,[],""]
+6:I[6423,[],""]
+7:I[6330,["185","static/chunks/app/layout-711fd03104726090.js"],"default"]
+3:T8a1,# 🎓 Lección 15 — Multiple testing: por qué "1 de 7 siempre pasa"
+
+**Caso real (12-jul-2026):** probamos la estrategia del video de Alex Ruiz (Donchian +
+stop ATR + TP 3R) en 7 divisas con procedimiento honesto (elegir parámetros solo con el
+70% inicial, juzgar con el 30% final). **Fallaron 6 de 7. Pasó GBP/USD.**
+¿Encontramos un edge en la libra? **No.** Y saber por qué es una de las lecciones más
+importantes del trading cuantitativo.
+
+## La idea en una frase
+
+**Si pruebas la misma idea en muchos lugares, el azar te va a regalar un "ganador"
+aunque la idea no funcione en ninguno.**
+
+## La intuición
+
+Lanza 7 monedas y pregúntate: "¿alguna salió cara 4 veces seguidas?". Con una moneda
+sería raro; con 7 intentos, es probable. Cada par de divisas es un "intento" más.
+Con 7 pares probados, esperar ~1 falso positivo no es mala suerte: es la estadística
+haciendo su trabajo.
+
+## Cómo detectar al impostor
+
+El "ganador" por azar suele delatarse. GBP/USD mostró las tres banderas rojas:
+
+1. **Muestra chica:** 15 operaciones out-of-sample. Con n<30, las métricas son casi ruido
+   (el propio LEEME del pack lo advertía).
+2. **In-sample malo:** la config elegida PERDÍA en el tramo de entrenamiento (expR −0,05)
+   y "ganó" en el test. Un edge real suele verse en ambos tramos; ganar solo en el test
+   es la firma de la suerte.
+3. **Sin vecindario:** los parámetros vecinos (stop ±25%) daban resultados malos.
+   Un edge real vive en una MESETA de configuraciones parecidas; el azar vive en picos aislados.
+
+## La regla práctica del sistema
+
+- Cuantos más activos/configs pruebes, **más alto el listón** para creerle a un positivo.
+- Un positivo aislado en N intentos exige confirmación independiente: otro período,
+  otro mercado correlacionado, forward-test en vivo.
+- Por eso nuestro pipeline valida con walk-forward multi-fold + meseta de parámetros +
+  sub-períodos, y aun así exige forward-test antes de dinero real (ej.: Squeeze BTC 4h).
+
+**Conexión con lecciones previas:** L5 (backtesting sin autoengaño), L7 (validar
+estrategias), 14 (el método en acción con cripto). Este caso añade la pieza que faltaba:
+el sesgo de probar en muchos lugares a la vez.
+5:["slug","15-multiple-testing-por-que-1-de-7-siempre-pasa","d"]
+0:["c7Sbl6SY4obN80tAs4ZJY",[[["",{"children":["l",{"children":[["slug","15-multiple-testing-por-que-1-de-7-siempre-pasa","d"],{"children":["__PAGE__?{\"slug\":\"15-multiple-testing-por-que-1-de-7-siempre-pasa\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["l",{"children":[["slug","15-multiple-testing-por-que-1-de-7-siempre-pasa","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"15-multiple-testing-por-que-1-de-7-siempre-pasa","md":"$3","quiz":null}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/curso-inversiones/_next/static/css/6441150a4893aea6.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","link",null,{"rel":"apple-touch-icon","href":"/curso-inversiones/icon.svg"}]}],["$","body",null,{"children":[["$","header",null,{"className":"topbar","children":["$","a",null,{"href":"/curso-inversiones/","children":"📈 Curso de Inversiones"}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}],["$","$L7",null,{}]]}]]}]],null],null],["$L8",null]]]]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#0e1116"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"Curso de Inversiones"}],["$","meta","4",{"name":"description","content":"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."}],["$","link","5",{"rel":"manifest","href":"/curso-inversiones/manifest.webmanifest","crossOrigin":"use-credentials"}],["$","meta","6",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Curso Inv."}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
+1:null

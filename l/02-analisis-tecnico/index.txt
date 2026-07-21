@@ -1,0 +1,100 @@
+2:I[7401,["972","static/chunks/972-12e2217c9d7e2efd.js","274","static/chunks/274-8a320335a767161c.js","131","static/chunks/app/l/%5Bslug%5D/page-b8847c331a8409c5.js"],"default"]
+4:I[4707,[],""]
+6:I[6423,[],""]
+7:I[6330,["185","static/chunks/app/layout-711fd03104726090.js"],"default"]
+3:T1263,# 📈 Análisis Técnico — cómo lee un gráfico el sistema (Lección 2)
+
+> Documento vivo del agente **Tutor**. Aquí aprendes a leer lo que la pestaña "📊 Técnico" del dashboard te muestra. Usamos ejemplos reales del 18-jun-2026.
+
+---
+
+## La idea de fondo
+El **Análisis Técnico** no adivina el futuro: mide el **estado actual** del precio (¿sube, baja, está caro, está barato, tiene fuerza?) para tomar decisiones con probabilidad a favor, no por corazonada. El sistema calcula 5 herramientas. Vamos una por una.
+
+---
+
+## 1. Medias móviles (SMA 20 / 50 / 200)
+Es el **precio promedio** de los últimos N días, dibujado como una línea suave. Borra el ruido y muestra la dirección.
+
+- **SMA 20** = corto plazo (humor del último mes).
+- **SMA 50** = mediano plazo.
+- **SMA 200** = la "gran tendencia" (la más importante).
+
+**Cómo se lee:**
+- Precio **sobre** sus medias y medias ordenadas (20 > 50 > 200) → **tendencia alcista** 🟢
+- Precio **bajo** sus medias (20 < 50 < 200) → **tendencia bajista** 🔴
+- Mezclado → **lateral / mixta** ⚪
+
+> 🍎 **Ejemplo AAPL (hoy):** precio $297, sobre la media 50 ($288) y la 200 ($268) = **tendencia de fondo alcista**. PERO bajo la media 20 ($303) = está en un **retroceso corto** dentro de esa tendencia. Eso es justo lo que buscamos para "comprar en la bajada".
+
+---
+
+## 2. RSI (Índice de Fuerza Relativa) — 0 a 100
+Mide si el precio está **"sobrecomprado" o "sobrevendido"** en el corto plazo. Es como un termómetro.
+
+- **RSI > 70** = sobrecompra 🔥 (subió mucho y rápido; riesgo de techo/corrección).
+- **RSI < 30** = sobreventa 🧊 (cayó mucho; posible rebote).
+- **30–70** = zona neutral.
+
+> 🍎 **AAPL hoy:** RSI 39 → bajo, con margen para subir (no está caro). Buena señal para una compra.
+> ⚠️ **USD/JPY hoy:** RSI 79 → sobrecompra. Aunque la tendencia sea alcista, comprar ahí es comprar caro. Por eso el scanner lo marcó "VIGILAR (R:R bajo)", no "COMPRAR".
+
+---
+
+## 3. MACD — el medidor de impulso (momentum)
+Compara dos medias rápidas para decir si la **fuerza** del movimiento está creciendo o muriendo. En el dashboard lo ves como barras (histograma).
+
+- **Cruce alcista** (barras sobre cero / verdes) = el impulso comprador manda.
+- **Cruce bajista** (barras bajo cero / rojas) = el impulso vendedor manda.
+- Lo más útil: si las barras **se achican** hacia cero, el movimiento se está agotando (puede venir un giro).
+
+> 🍎 **AAPL hoy:** MACD en cruce bajista PERO el histograma **mejorando** = la caída se está frenando. Coherente con "está terminando el retroceso".
+
+---
+
+## 4. Soporte y Resistencia — el piso y el techo
+- **Soporte:** precio donde históricamente deja de caer (un "piso" donde aparecen compradores).
+- **Resistencia:** precio donde deja de subir (un "techo" donde aparecen vendedores).
+
+Se usan para decidir **dónde entrar, dónde poner el stop y dónde tomar ganancia**.
+
+> 🍎 **AAPL hoy:** soporte ~$285, resistencia ~$317. Por eso pusimos el stop **bajo** el soporte ($283) y el objetivo cerca de la resistencia ($312).
+
+---
+
+## 5. ATR (Average True Range) — el medidor de volatilidad
+Dice **cuánto se mueve en promedio** el activo por día (en dólares). No dice dirección, dice **cuánta gasolina** tiene.
+
+- Sirve para poner el **stop a una distancia sensata**: ni tan cerca que te saque el ruido normal, ni tan lejos que arriesgues de más.
+- Regla del sistema: **stop a 2×ATR** del precio.
+
+> 🍎 **AAPL hoy:** ATR ~$8. El stop a 2×ATR quedó ~$281–283. Así, el vaivén normal de Apple no te saca por error.
+
+---
+
+## Cómo junta todo el sistema (el "score" del scanner)
+La pestaña 🔍 **Oportunidades** combina estas señales en un **puntaje**:
+
+| Señal | Suma/resta al score |
+|---|---|
+| Tendencia alcista / bajista | +2 / −2 |
+| Precio sobre / bajo media 20 | +1 / −0,5 |
+| RSI en sobreventa / sobrecompra | +1,5 / −1,5 |
+| MACD cruce alcista / bajista | +1 / −1 |
+| Momentum mejorando / debilitándose | +0,5 / −0,5 |
+
+Luego le suma el **R:R** (riesgo:recompensa) y traduce todo a: 🟢 COMPRAR · 🟡 VIGILAR · ⚪ ESPERAR · 🔴 EVITAR.
+
+> 🎯 **La regla de oro:** el técnico te dice *cuándo* y *a qué precio*; pero **nunca** se opera solo por el gráfico. Siempre se cruza con fundamental + sentimiento + gestión de riesgo (Lección 3).
+
+---
+
+### ✍️ Mini-repaso
+- Tendencia = medias. Caro/barato = RSI. Fuerza = MACD. Piso/techo = soporte/resistencia. Volatilidad = ATR.
+- "Comprar en la bajada" = tendencia de fondo alcista + retroceso corto (RSI bajo) cerca de un soporte.
+
+> Próxima lección (03): **Gestión de riesgo** — la fórmula exacta para saber cuántas acciones comprar sin arriesgar de más.
+5:["slug","02-analisis-tecnico","d"]
+0:["c7Sbl6SY4obN80tAs4ZJY",[[["",{"children":["l",{"children":[["slug","02-analisis-tecnico","d"],{"children":["__PAGE__?{\"slug\":\"02-analisis-tecnico\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["l",{"children":[["slug","02-analisis-tecnico","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"02-analisis-tecnico","md":"$3","quiz":{"questions":[{"q":"¿Qué mide el RSI?","options":["El valor real (fundamental) de la empresa","El momentum: si el activo está sobrecomprado o sobrevendido","La deuda de la empresa","El dividendo que paga"],"answer":1,"explain":"RSI alto (>70) = sobrecompra; bajo (<30) = sobreventa. Es un indicador de momentum, no de valor."},{"q":"¿Para qué sirve el ADX?","options":["Para medir la FUERZA de la tendencia (no su dirección)","Para predecir noticias","Para calcular impuestos","Para medir el dividendo"],"answer":0,"explain":"El sistema exige ADX ≥ 25 para operar: sin fuerza de tendencia, el precio serrucha y las señales fallan (whipsaws)."},{"q":"Comprar cuando el precio ya está muy extendido sobre su media suele dar…","options":["Mejor precio de entrada","Mal R:R — poco recorrido hacia arriba y mucho riesgo de pullback","Cero riesgo","Más dividendos"],"answer":1,"explain":"Por eso el scanner marca 'ESPERAR (extendido)': mejor esperar un retroceso a mejor precio que perseguir."}]}}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/curso-inversiones/_next/static/css/6441150a4893aea6.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","link",null,{"rel":"apple-touch-icon","href":"/curso-inversiones/icon.svg"}]}],["$","body",null,{"children":[["$","header",null,{"className":"topbar","children":["$","a",null,{"href":"/curso-inversiones/","children":"📈 Curso de Inversiones"}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}],["$","$L7",null,{}]]}]]}]],null],null],["$L8",null]]]]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#0e1116"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"Curso de Inversiones"}],["$","meta","4",{"name":"description","content":"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."}],["$","link","5",{"rel":"manifest","href":"/curso-inversiones/manifest.webmanifest","crossOrigin":"use-credentials"}],["$","meta","6",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Curso Inv."}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
+1:null

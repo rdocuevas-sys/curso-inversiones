@@ -1,0 +1,62 @@
+2:I[7401,["972","static/chunks/972-12e2217c9d7e2efd.js","274","static/chunks/274-8a320335a767161c.js","131","static/chunks/app/l/%5Bslug%5D/page-b8847c331a8409c5.js"],"default"]
+4:I[4707,[],""]
+6:I[6423,[],""]
+7:I[6330,["185","static/chunks/app/layout-711fd03104726090.js"],"default"]
+3:Te11,# Lección 9 — Equipo de Opciones: comprar vs vender prima según la volatilidad
+
+> Educamos la mesa de Opciones (22-jun). Idea central de los grandes (Jane Street, AQR):
+> el edge en opciones es **chico, repetible y disciplinado**, con **riesgo siempre definido**.
+> Y la jugada se **adapta a la volatilidad** (cara o barata), no es siempre la misma.
+
+---
+
+## El manual del equipo de Opciones
+
+**Qué hace:** apuestas DIRECCIONALES (alcista/bajista) con **riesgo definido**, usando *spreads*
+(dos patas) — nunca opciones sueltas de lotería ni intradía (la comisión + el desgaste de tiempo
+*theta* + el desplome de volatilidad *IV crush* se comen el edge).
+
+**Cuándo actúa:** sobre un nombre de **calidad** (idealmente de la lista blanca de Acciones) que
+tenga una **señal direccional** clara. El equipo Técnico da la dirección; el de Opciones la
+estructura.
+
+**La decisión clave — ¿comprar o vender prima? Según el IV Rank:**
+- **IV Rank** mide qué tan cara está la volatilidad HOY vs su último año (0 = lo más barata, 100 = lo más cara).
+- **IV barata (Rank bajo o sin dato) → COMPRAR prima = DEBIT SPREAD.** Pagas un débito; ese débito es tu **pérdida máxima**. Ganas si el activo se mueve a favor. Ej.: comprar call 340 / vender call 375.
+- **IV cara (Rank ≥ 50) → VENDER prima = CREDIT SPREAD.** Cobras un crédito por adelantado (esa es tu **ganancia máxima**); ganas si el activo NO se va en contra. Mayor probabilidad de acertar, pero ganas poco por trade y arriesgas más (R:R < 1). Ej. alcista: *bull put spread* (vender put 290 / comprar put 270).
+
+> Por qué: cuando la volatilidad está cara, las primas están infladas → conviene ser el que VENDE
+> (cobra caro el seguro). Cuando está barata, conviene COMPRAR. Es la disciplina de AQR aplicada a opciones.
+
+**Strikes:** se eligen por **delta** (probabilidad aproximada de terminar dentro del dinero), no a ojo.
+Debit: compra Δ~0,60 / vende Δ~0,30. Credit: vende Δ~0,30 / compra Δ~0,15 (ala de protección).
+
+**Vencimiento:** 30-45 días (punto dulce: suficiente tiempo, sin que la theta queme demasiado).
+
+**Liquidez obligatoria:** interés abierto ≥ 50 y spread bid/ask ≤ 15%. Si no, mejor operar la acción.
+
+**Salidas:**
+- Debit: tomar ~50-75% de la ganancia máxima; cerrar/rolar a ~21 DTE.
+- Credit: tomar ~50% del crédito; cerrar si la pérdida llega a ~2× el crédito; gestionar a ~21 DTE.
+
+**Riesgo:** el tamaño lo pone el **Riesgo central** (capital asignado a la mesa de Opciones). Riesgo siempre definido = la pérdida máxima se conoce de antemano.
+
+---
+
+## Ruta de educación (fases)
+- **F1 — Debit spreads** (lo que ya estrenamos con el spread de GOOGL 340/380, op #5). ✅
+- **F2 — IV Rank real: debit vs credit** — ya construido; se activa cuando el almacén acumule ~20+ días de IV (hoy cae a debit mientras junta histórico). 🔧
+- **F3 — Gestión de rolado/cierre a 21 DTE** + afinar credit spreads.
+
+## Límites honestos
+- **No se puede backtestear** limpio gratis (no hay histórico de cadenas de opciones) → se valida con la investigación + paper, igual que la lista blanca.
+- **El IV Rank necesita ~20+ días** de IV acumulada; el sistema ya la guarda día a día (`almacen.iv`), y mientras tanto el estratega cae a debit. En unas semanas, la decisión debit/credit se activa sola.
+
+## Ejemplo real (hoy)
+GOOGL alcista, 38 DTE, IV Rank acumulando → **DEBIT SPREAD CALL 340/375**, débito ~$1.412 (riesgo máx),
+ganancia máx ~$2.088. Cuando haya histórico y la IV esté cara, el mismo pedido devolvería un *bull put
+credit spread* en vez del debit.
+5:["slug","09-equipo-de-opciones-debit-vs-credit-por-volatilidad","d"]
+0:["c7Sbl6SY4obN80tAs4ZJY",[[["",{"children":["l",{"children":[["slug","09-equipo-de-opciones-debit-vs-credit-por-volatilidad","d"],{"children":["__PAGE__?{\"slug\":\"09-equipo-de-opciones-debit-vs-credit-por-volatilidad\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["l",{"children":[["slug","09-equipo-de-opciones-debit-vs-credit-por-volatilidad","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"09-equipo-de-opciones-debit-vs-credit-por-volatilidad","md":"$3","quiz":null}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/curso-inversiones/_next/static/css/6441150a4893aea6.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","link",null,{"rel":"apple-touch-icon","href":"/curso-inversiones/icon.svg"}]}],["$","body",null,{"children":[["$","header",null,{"className":"topbar","children":["$","a",null,{"href":"/curso-inversiones/","children":"📈 Curso de Inversiones"}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}],["$","$L7",null,{}]]}]]}]],null],null],["$L8",null]]]]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#0e1116"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"Curso de Inversiones"}],["$","meta","4",{"name":"description","content":"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."}],["$","link","5",{"rel":"manifest","href":"/curso-inversiones/manifest.webmanifest","crossOrigin":"use-credentials"}],["$","meta","6",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Curso Inv."}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
+1:null

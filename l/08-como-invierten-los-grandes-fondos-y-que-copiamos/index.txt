@@ -1,0 +1,75 @@
+2:I[7401,["972","static/chunks/972-12e2217c9d7e2efd.js","274","static/chunks/274-8a320335a767161c.js","131","static/chunks/app/l/%5Bslug%5D/page-b8847c331a8409c5.js"],"default"]
+4:I[4707,[],""]
+6:I[6423,[],""]
+7:I[6330,["185","static/chunks/app/layout-711fd03104726090.js"],"default"]
+3:T15d7,# Lección 8 — Cómo invierten los grandes fondos (y qué copiamos)
+
+> Investigación de 12 fondos top (22-jun-2026) para educar nuestro equipo de Acciones.
+> La idea: no inventar, sino aprender de los que llevan décadas ganando — y adaptarlo a
+> nuestra escala (paper trading, capital chico, foco acciones EE.UU.).
+
+---
+
+## Los 12 fondos, en una línea cada uno
+
+**Quant (modelos, cero emoción):**
+- **Renaissance / Medallion** — el mejor track record de la historia (Sharpe >2, ~39% neto/año 31 años). Cientos de señales chiquititas combinadas en UN modelo. OJO: su retorno dependió de apalancamiento 20:1 que el IRS declaró abusivo (multa $7.000M) → **no se copia**.
+- **Two Sigma** — plataforma centralizada, 250+ PhDs, ensamble de señales débiles + neutralización de factores.
+- **D.E. Shaw** — Sharpe ~1,44 ≈ **3 veces** el de sus estrategias sueltas, solo por combinar estrategias poco correlacionadas. Devolvió la mitad de las ganancias para no diluir el edge (disciplina de capacidad).
+
+**Pod shops (= NUESTRO modelo: equipos separados + riesgo central):**
+- **Citadel · Millennium · Point72** — decenas/cientos de "pods" (equipos) autónomos, con un **Riesgo central** que reparte el capital y los apaga si pierden.
+
+**Acciones long (cómo eligen QUÉ comprar):**
+- **Berkshire (Buffett)** — value: negocios excelentes (ROE alto, foso, poca deuda) a precio razonable. Muy concentrado (top 10 = 91%).
+- **Baillie Gifford** — growth a 5-10 años: cazan los pocos ganadores que hacen 10-50x; toleran caídas de -45% en el camino.
+- **Tiger Global** — growth/tech, pero **caso de estudio de lo que NO hacer**: en 2022 cayó ~-56% por concentrar + sobrepagar crecimiento + apalancar.
+
+**Factores / macro / disciplina:**
+- **AQR** — factores académicos: value, momentum, quality, carry. Su hallazgo de oro abajo.
+- **Bridgewater** — macro sistemático + risk parity (dimensionar por riesgo, no por dólares).
+- **Jane Street** — market maker: edge chico y repetible × disciplina vence a la apuesta heroica.
+
+---
+
+## Las 5 lecciones que SÍ copiamos
+
+### 1. El fundamental decide QUÉ; el técnico decide CUÁNDO
+Las tres casas de acciones long filtran *qué* comprar por **calidad**, y dejan el *cuándo* a otra capa. Para nosotros: armar una **lista blanca** de acciones de calidad y **solo hacer swing técnico sobre esa lista**. Nunca operar un nombre que no pase el filtro fundamental.
+
+### 2. Combinar señales débiles e independientes (no una "señal mágica")
+Lo que más se repite (RenTech, Two Sigma, D.E. Shaw, AQR): el edge sale de **varias señales poco correlacionadas combinadas**, no de una sola. El hallazgo de oro de **AQR**: *value y momentum se mueven al revés* (lo barato suele venir cayendo; lo que sube suele estar caro), así que **combinarlos** da una cartera mucho mejor que cualquiera solo. La receta práctica:
+> **Momentum + Quality como núcleo, Value como contrapeso**, integrados en **un solo puntaje por acción**.
+Es decir: comprar lo que **sube Y es rentable/de calidad** (evita el "momentum basura"), no solo lo que sube.
+
+### 3. Calidad = rentabilidad + crecimiento + balance sano + líder
+Filtro concreto y replicable:
+- **ROE ≥ 15%** sostenido (Buffett) **o** crecimiento de ingresos **> 15-20%** sostenido (Baillie/Tiger),
+- **Flujo de caja libre positivo** y **Deuda/EBITDA < 2-3x** (esto descarta el "growth sin ganancias" que reventó a Tiger en 2022),
+- **#1-2 de su categoría** con ventaja (foso),
+- bonus: recompra acciones / dividendo sostenible.
+
+### 4. El Riesgo central es el corazón — y ya lo tenemos (modelo pod-shop)
+Los pod shops gobiernan equipos autónomos con un **Riesgo central** que:
+- **Stop-out escalonado** (documentado en Millennium): a **-5%** de caída recorta el capital del equipo a la mitad; a **-7,5%** lo apaga y devuelve el capital al pool.
+- **Reparte el capital** hacia los equipos que generan resultados consistentes y se lo quita a los que pierden. **Premia consistencia, no apuestas grandes.**
+- **Dimensiona por riesgo/volatilidad** (Bridgewater), no por dólares: menos tamaño a lo volátil.
+- **"Modo Academy" (Point72):** un equipo nuevo prueba en **paper aislado** y solo recibe capital real tras demostrar track record + disciplina. ← justo donde estamos.
+
+### 5. Validar honesto y no sobre-concentrar
+- Backtests **netos de comisiones y slippage**; rechazar señales sin lógica económica; vigilar que la señal **siga viva** (no se haya muerto). Perseguir **Sharpe alto y consistencia**, no el "trade del año".
+- **Concentración con límites:** tope de peso por posición y por sector; nunca apalancamiento agresivo. La disciplina de salida (stop) la aporta nuestra capa de swing — que es justo lo que a Baillie y Tiger les faltó.
+
+---
+
+## Qué significa esto para NUESTRO equipo de Acciones
+1. **Universo = lista blanca de calidad** (filtros del punto 3) → solo operamos esos nombres.
+2. **Puntaje integrado** momentum + quality (+ value de contrapeso) sobre el swing técnico actual.
+3. **Riesgo central estilo pod-shop:** stop-out 5%/7,5%, sizing por volatilidad, tope por sector, modo Academy.
+4. **Probar 3 perfiles** (conservador/balanceado/agresivo) en backtest neto de costos y en paper, y dejar que los datos enseñen.
+
+*Fuentes: 13F (SEC EDGAR/whalewisdom), cartas de Berkshire, papers de AQR (Value & Momentum Everywhere), Bridgewater (All Weather), análisis de Net Interest/The Diff sobre pod shops. Las cifras duras son verificables; la mecánica interna de las señales es propietaria (principios generales de la industria).*
+5:["slug","08-como-invierten-los-grandes-fondos-y-que-copiamos","d"]
+0:["c7Sbl6SY4obN80tAs4ZJY",[[["",{"children":["l",{"children":[["slug","08-como-invierten-los-grandes-fondos-y-que-copiamos","d"],{"children":["__PAGE__?{\"slug\":\"08-como-invierten-los-grandes-fondos-y-que-copiamos\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["l",{"children":[["slug","08-como-invierten-los-grandes-fondos-y-que-copiamos","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"08-como-invierten-los-grandes-fondos-y-que-copiamos","md":"$3","quiz":null}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/curso-inversiones/_next/static/css/6441150a4893aea6.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","link",null,{"rel":"apple-touch-icon","href":"/curso-inversiones/icon.svg"}]}],["$","body",null,{"children":[["$","header",null,{"className":"topbar","children":["$","a",null,{"href":"/curso-inversiones/","children":"📈 Curso de Inversiones"}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}],["$","$L7",null,{}]]}]]}]],null],null],["$L8",null]]]]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#0e1116"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"Curso de Inversiones"}],["$","meta","4",{"name":"description","content":"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."}],["$","link","5",{"rel":"manifest","href":"/curso-inversiones/manifest.webmanifest","crossOrigin":"use-credentials"}],["$","meta","6",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Curso Inv."}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
+1:null

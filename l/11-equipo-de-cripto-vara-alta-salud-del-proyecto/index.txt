@@ -1,0 +1,51 @@
+2:I[7401,["972","static/chunks/972-12e2217c9d7e2efd.js","274","static/chunks/274-8a320335a767161c.js","131","static/chunks/app/l/%5Bslug%5D/page-b8847c331a8409c5.js"],"default"]
+4:I[4707,[],""]
+6:I[6423,[],""]
+7:I[6330,["185","static/chunks/app/layout-711fd03104726090.js"],"default"]
+3:Ta7c,# Lección 11 — Equipo de Cripto: vara alta + salud del proyecto
+
+> Educamos la mesa de Cripto (22-jun). Es la más **frágil** del sistema: en el backtest honesto
+> la cripto restaba (BTC −4R/0% win fue el peor). Por eso no la apagamos, pero le ponemos la
+> **vara muy alta** y exigimos que el proyecto esté **sano**. Hoy opera en "modo Academy" (capital
+> simbólico) hasta que demuestre un track record.
+
+---
+
+## El manual del equipo
+
+**Qué opera:** las criptos grandes y líquidas (BTC, ETH, SOL, BNB, XRP, ADA, …). Solo **longs**
+(comprar), nunca cortos (sin edge validado).
+
+**Las DOS condiciones (ambas obligatorias):**
+1. **Vara alta de tendencia (el CUÁNDO):** solo si **ADX ≥ 30** (tendencia muy fuerte, no cualquier
+   subidita) **y** momentum de 3 meses **≥ +8%**. La mayoría de los días esto NO se cumple → ESPERAR.
+   La disciplina es no comprar rebotes en mercado bajista (eso fue lo que sangró en el backtest).
+2. **Salud del proyecto (el QUÉ):** `seleccion_cripto` chequea, con datos gratis de CoinGecko:
+   - **Dilución futura (FDV/cap):** cuánta moneda queda por emitir. Alta = presión a la baja. Tope ~1,6.
+   - **Desarrollo (commits GitHub 4 sem):** proyecto vivo vs abandonado. 0 commits = bandera roja.
+   - **Liquidez (volumen/cap):** que se transe de verdad.
+   - **Ranking de mercado:** top-50 (evitar micro-caps).
+
+> Es el equivalente cripto de la "lista blanca de calidad" de Acciones: el fundamental define
+> QUÉ cripto vale la pena, la tendencia define CUÁNDO. Ejemplos reales: **BNB** la rechaza por
+> desarrollo muerto (su repo público no registra commits) + poca liquidez; **XRP** por dilución alta.
+
+**Riesgo:** capital SIMBÓLICO (modo Academy del Riesgo central) hasta validar. Solo longs, sin apalancamiento.
+
+## Ruta de educación (fases)
+- **F1 — Vara alta + salud, solo BTC/ETH.** ✅ (filtro de salud construido)
+- **F2 — On-chain real** (direcciones activas, flujos) — requiere Glassnode/Santiment (de pago); hoy
+  usamos tokenomics + desarrollo de CoinGecko como proxy gratis.
+- **F3 — Rotación BTC/alts** según el ciclo de mercado.
+
+## Límites honestos
+- **CoinGecko free rate-limita** fuerte el endpoint de fundamentales (solo ~3-5 monedas por corrida) →
+  el filtro **acumula en cache** (`data/salud_cripto.json`) corrida a corrida; las que faltan usan su
+  último dato conocido o pasan por defecto hasta tener dato. En el dashboard (panel del equipo Cripto)
+  se ve cuáles son dato "vivo" vs "cache".
+- **On-chain real** (lo que de verdad usan los fondos cripto) es de pago → por ahora, proxy gratis.
+- El edge cripto es frágil: aunque pase los filtros, va con capital simbólico y vara alta.
+5:["slug","11-equipo-de-cripto-vara-alta-salud-del-proyecto","d"]
+0:["c7Sbl6SY4obN80tAs4ZJY",[[["",{"children":["l",{"children":[["slug","11-equipo-de-cripto-vara-alta-salud-del-proyecto","d"],{"children":["__PAGE__?{\"slug\":\"11-equipo-de-cripto-vara-alta-salud-del-proyecto\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["l",{"children":[["slug","11-equipo-de-cripto-vara-alta-salud-del-proyecto","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"11-equipo-de-cripto-vara-alta-salud-del-proyecto","md":"$3","quiz":null}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","l","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/curso-inversiones/_next/static/css/6441150a4893aea6.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"es","children":[["$","head",null,{"children":["$","link",null,{"rel":"apple-touch-icon","href":"/curso-inversiones/icon.svg"}]}],["$","body",null,{"children":[["$","header",null,{"className":"topbar","children":["$","a",null,{"href":"/curso-inversiones/","children":"📈 Curso de Inversiones"}]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":"404"}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],"notFoundStyles":[]}]}],["$","$L7",null,{}]]}]]}]],null],null],["$L8",null]]]]
+8:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","content":"#0e1116"}],["$","meta","2",{"charSet":"utf-8"}],["$","title","3",{"children":"Curso de Inversiones"}],["$","meta","4",{"name":"description","content":"De cero a gestor de una firma — el curso del sistema de inversiones, en tu bolsillo."}],["$","link","5",{"rel":"manifest","href":"/curso-inversiones/manifest.webmanifest","crossOrigin":"use-credentials"}],["$","meta","6",{"name":"apple-mobile-web-app-capable","content":"yes"}],["$","meta","7",{"name":"apple-mobile-web-app-title","content":"Curso Inv."}],["$","meta","8",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}]]
+1:null
